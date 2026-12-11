@@ -1,0 +1,5584 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+    <title>
+        Al-Khawaja Real Estate | عقارات وإيجارات شهرية في عجمان
+    </title>
+
+    <meta
+        name="description"
+        content="غرف وبارتيشن وأسرة للإيجار الشهري في عجمان للشباب والبنات والعائلات.">
+
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+
+    <meta
+        property="og:title"
+        content="Al-Khawaja Real Estate">
+
+    <meta
+        property="og:description"
+        content="غرف وبارتيشن وأسرة للإيجار الشهري في عجمان.">
+
+    <meta
+        property="og:url"
+        id="ogUrl"
+        content="">
+
+    <link
+        rel="canonical"
+        id="canonicalUrl"
+        href="">
+
+    <link
+        rel="icon"
+        href="favicon.png">
+
+    <style>
+        :root {
+            --background: #070b14;
+            --panel: #111827;
+            --panel-light: #182235;
+            --input: #0d1523;
+            --gold: #e5bd4b;
+            --gold-light: #ffe18a;
+            --green: #25d366;
+            --green-dark: #128c7e;
+            --blue: #00c7f2;
+            --white: #f6f7fb;
+            --muted: #a9b2c3;
+            --danger: #ef4444;
+            --border: rgba(255, 255, 255, 0.1);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            overflow-x: hidden;
+            background: var(--background);
+            color: var(--white);
+            font-family: Tahoma, Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        body.admin-open {
+            overflow: hidden;
+        }
+
+        button,
+        input,
+        select,
+        textarea {
+            font: inherit;
+        }
+
+        button,
+        a {
+            touch-action: manipulation;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        .wrap {
+            width: min(1180px, calc(100% - 28px));
+            margin-inline: auto;
+        }
+
+        .topbar {
+            position: sticky;
+            top: 0;
+            z-index: 40;
+            background: rgba(7, 11, 20, 0.92);
+            border-bottom: 1px solid var(--border);
+            backdrop-filter: blur(14px);
+        }
+
+        .navigation {
+            min-height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+        }
+
+        .brand {
+            color: var(--gold);
+            font-size: clamp(18px, 3vw, 26px);
+            font-weight: 900;
+            white-space: nowrap;
+        }
+
+        .navigation-links {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .navigation-links > a,
+        .language-buttons button {
+            padding: 8px 12px;
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            background: transparent;
+            color: white;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .navigation-links > a:hover,
+        .language-buttons button:hover {
+            border-color: var(--gold);
+        }
+
+        .language-buttons {
+            display: flex;
+            gap: 5px;
+        }
+
+        .language-buttons button.active {
+            border-color: var(--gold);
+            background: var(--gold);
+            color: #111827;
+        }
+
+        .hero {
+            position: relative;
+            min-height: 76vh;
+            display: grid;
+            place-items: center;
+            overflow: hidden;
+            text-align: center;
+            background:
+                linear-gradient(
+                    180deg,
+                    rgba(4, 8, 18, 0.42),
+                    rgba(4, 8, 18, 0.92)
+                ),
+                url("images/hero.jpg") center / cover no-repeat;
+        }
+
+        .hero-content {
+            width: min(850px, calc(100% - 30px));
+            padding-block: 80px;
+        }
+
+        .hero-logo {
+            width: 92px;
+            height: 92px;
+            margin: 0 auto 18px;
+            display: grid;
+            place-items: center;
+            border: 2px solid var(--gold);
+            border-radius: 50%;
+            background: rgba(7, 11, 20, 0.65);
+            color: var(--gold);
+            font-size: 30px;
+            font-weight: 900;
+            box-shadow: 0 0 36px rgba(229, 189, 75, 0.4);
+        }
+
+        .hero h1 {
+            margin: 0 0 12px;
+            font-size: clamp(32px, 7vw, 68px);
+            line-height: 1.15;
+            text-shadow: 0 8px 30px #000;
+        }
+
+        .hero p {
+            margin: 0;
+            color: #e5e8ef;
+            font-size: clamp(17px, 2.4vw, 23px);
+        }
+
+        .hero-actions {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+
+        .button {
+            min-height: 48px;
+            padding: 13px 18px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            border: 0;
+            border-radius: 14px;
+            font-weight: 800;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .button-gold {
+            background:
+                linear-gradient(
+                    135deg,
+                    #d9aa2c,
+                    var(--gold-light)
+                );
+            color: #111827;
+        }
+
+        .button-green {
+            background:
+                linear-gradient(
+                    135deg,
+                    var(--green),
+                    var(--green-dark)
+                );
+            color: white;
+        }
+
+        .button-dark {
+            border: 1px solid var(--border);
+            background: #263449;
+            color: white;
+        }
+
+        .button-danger {
+            background: var(--danger);
+            color: white;
+        }
+
+        .section {
+            padding-block: 60px;
+        }
+
+        .section-title {
+            margin: 0 0 26px;
+            color: var(--gold);
+            text-align: center;
+            font-size: clamp(27px, 4vw, 40px);
+        }
+
+        .card {
+            padding: 20px;
+            border: 1px solid var(--border);
+            border-radius: 22px;
+            background:
+                linear-gradient(
+                    145deg,
+                    var(--panel),
+                    var(--panel-light)
+                );
+            box-shadow: 0 18px 50px rgba(0, 0, 0, 0.24);
+        }
+
+        .field {
+            width: 100%;
+            min-height: 48px;
+            padding: 13px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            outline: none;
+            background: var(--input);
+            color: white;
+        }
+
+        .field:focus {
+            border-color: var(--gold);
+            box-shadow: 0 0 0 3px rgba(229, 189, 75, 0.12);
+        }
+
+        textarea.field {
+            resize: vertical;
+        }
+
+        .filters {
+            display: grid;
+            grid-template-columns: 2fr repeat(3, 1fr) auto;
+            gap: 10px;
+        }
+
+        .properties-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+            margin-top: 22px;
+        }
+
+        .property-card {
+            padding: 0;
+            overflow: hidden;
+        }
+
+        .property-gallery {
+            position: relative;
+            height: 230px;
+            overflow: hidden;
+            background: #202b3d;
+        }
+
+        .property-gallery img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .image-counter {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            padding: 4px 9px;
+            border-radius: 999px;
+            background: rgba(0, 0, 0, 0.7);
+            font-size: 12px;
+        }
+
+        .property-content {
+            padding: 17px;
+        }
+
+        .property-content h3 {
+            margin: 12px 0 4px;
+            font-size: 22px;
+        }
+
+        .badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .badge {
+            padding: 4px 9px;
+            border-radius: 999px;
+            background: #23314a;
+            font-size: 12px;
+        }
+
+        .badge-available {
+            background: #113f2b;
+            color: #8ef0b6;
+        }
+
+        .muted {
+            color: var(--muted);
+        }
+
+        .property-price {
+            margin-block: 8px;
+            color: var(--gold);
+            font-size: 24px;
+            font-weight: 900;
+        }
+
+        .actions {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-top: 14px;
+        }
+
+        .actions > * {
+            flex: 1;
+        }
+
+        .empty-message {
+            padding: 35px;
+            color: var(--muted);
+            text-align: center;
+        }
+
+        .contact-grid,
+        .statistics-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+        }
+
+        .contact-grid a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .contact-item {
+            min-height: 120px;
+            display: grid;
+            place-items: center;
+            gap: 4px;
+            text-align: center;
+        }
+
+        .property-submission-form {
+            max-width: 840px;
+            margin-inline: auto;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .full-width {
+            grid-column: 1 / -1;
+        }
+
+        .upload-area {
+            padding: 22px;
+            border: 2px dashed rgba(229, 189, 75, 0.55);
+            border-radius: 16px;
+            text-align: center;
+            cursor: pointer;
+        }
+
+        .upload-area:hover {
+            background: rgba(229, 189, 75, 0.06);
+        }
+
+        .image-preview {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fill, minmax(100px, 1fr));
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .preview-item img {
+            width: 100%;
+            height: 90px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        .preview-actions {
+            display: flex;
+            gap: 4px;
+            margin-top: 4px;
+        }
+
+        .preview-actions button {
+            flex: 1;
+            border: 0;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+
+        .notice {
+            margin-top: 12px;
+            padding: 12px;
+            border-radius: 11px;
+            background: #11263d;
+            color: #b9ddff;
+        }
+
+        .floating-whatsapp {
+            position: fixed;
+            left: 15px;
+            bottom: 15px;
+            z-index: 70;
+            width: 62px;
+            height: 62px;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            background: var(--green);
+            color: white;
+            font-size: 28px;
+            text-decoration: none;
+            animation: whatsapp-pulse 2s infinite;
+        }
+
+        @keyframes whatsapp-pulse {
+            0% {
+                box-shadow:
+                    0 0 0 0 rgba(37, 211, 102, 0.6);
+            }
+
+            70% {
+                box-shadow:
+                    0 0 0 18px rgba(37, 211, 102, 0);
+            }
+
+            100% {
+                box-shadow:
+                    0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+
+        footer {
+            padding-block: 28px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            text-align: center;
+        }
+
+        /* لوحة الإدارة */
+
+        .modal {
+            position: fixed;
+            inset: 0;
+            z-index: 100;
+            display: grid;
+            place-items: center;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.84);
+        }
+
+        .modal-card {
+            width: min(480px, 100%);
+        }
+
+        .admin-shell {
+            position: fixed;
+            inset: 0;
+            z-index: 90;
+            overflow: auto;
+            background: var(--background);
+        }
+
+        .admin-topbar {
+            position: sticky;
+            top: 0;
+            z-index: 5;
+            padding: 12px;
+            border-bottom: 1px solid var(--border);
+            background: #0d1421;
+        }
+
+        .admin-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .admin-layout {
+            min-height: calc(100vh - 70px);
+            display: grid;
+            grid-template-columns: 230px 1fr;
+        }
+
+        .admin-sidebar {
+            padding: 15px;
+            border-left: 1px solid var(--border);
+            background: #0a101b;
+        }
+
+        .admin-sidebar button {
+            width: 100%;
+            margin-bottom: 8px;
+            text-align: right;
+        }
+
+        .admin-content {
+            padding: 20px;
+        }
+
+        .admin-page {
+            display: none;
+        }
+
+        .admin-page.active {
+            display: block;
+        }
+
+        .statistic-card {
+            text-align: center;
+        }
+
+        .statistic-card strong {
+            display: block;
+            color: var(--gold);
+            font-size: 28px;
+        }
+
+        .admin-list {
+            display: grid;
+            gap: 10px;
+        }
+
+        .admin-property-row {
+            display: grid;
+            grid-template-columns: 80px 1fr auto;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .admin-property-row img {
+            width: 80px;
+            height: 65px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        .log-item {
+            margin-block: 8px;
+            padding: 10px;
+            border-right: 4px solid var(--danger);
+            border-radius: 9px;
+            background: #1a2231;
+            word-break: break-word;
+        }
+
+        @media (max-width: 900px) {
+            .filters {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .properties-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .contact-grid,
+            .statistics-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 650px) {
+            .navigation {
+                align-items: flex-start;
+                flex-wrap: wrap;
+            }
+
+            .navigation-links > a {
+                display: none;
+            }
+
+            .language-buttons {
+                width: 100%;
+                overflow-x: auto;
+            }
+
+            .language-buttons button {
+                flex: 0 0 auto;
+                white-space: nowrap;
+            }
+
+            .hero {
+                min-height: 70vh;
+            }
+
+            .filters,
+            .properties-grid,
+            .form-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .full-width {
+                grid-column: auto;
+            }
+
+            .actions {
+                flex-direction: column;
+            }
+
+            .admin-layout {
+                display: block;
+            }
+
+            .admin-sidebar {
+                position: sticky;
+                top: 65px;
+                z-index: 4;
+                display: flex;
+                gap: 7px;
+                overflow-x: auto;
+                border: 0;
+                border-bottom: 1px solid var(--border);
+            }
+
+            .admin-sidebar button {
+                width: auto;
+                margin: 0;
+                flex: 0 0 auto;
+                white-space: nowrap;
+            }
+
+            .admin-content {
+                padding: 14px;
+            }
+
+            .admin-property-row {
+                grid-template-columns: 60px 1fr;
+            }
+
+            .admin-property-row img {
+                width: 60px;
+                height: 55px;
+            }
+
+            .admin-property-row .actions {
+                grid-column: 1 / -1;
+                flex-direction: row;
+            }
+
+            .floating-whatsapp {
+                width: 56px;
+                height: 56px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- الشريط العلوي -->
+    <header class="topbar">
+        <div class="wrap navigation">
+
+            <div class="brand">
+                Al-Khawaja Real Estate
+            </div>
+
+            <nav class="navigation-links">
+
+                <a href="#properties" data-i18n="properties">
+                    العقارات
+                </a>
+
+                <a href="#add-property" data-i18n="addProperty">
+                    أضف عقارك
+                </a>
+
+                <a href="#contact" data-i18n="contact">
+                    تواصل معنا
+                </a>
+
+                <div class="language-buttons">
+
+                    <button
+                        type="button"
+                        class="active"
+                        data-language="ar">
+                        العربية
+                    </button>
+
+                    <button
+                        type="button"
+                        data-language="en">
+                        English
+                    </button>
+
+                    <button
+                        type="button"
+                        data-language="ur">
+                        اردو
+                    </button>
+
+                    <button
+                        type="button"
+                        data-language="hi">
+                        हिन्दी
+                    </button>
+
+                </div>
+
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- الغلاف الرئيسي -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <div class="hero-logo">
+                AK
+            </div>
+
+            <h1>
+                Al-Khawaja Real Estate
+            </h1>
+
+            <p data-i18n="heroDescription">
+                غرف وبارتيشن وأسرة للإيجار الشهري في عجمان
+            </p>
+
+            <div class="hero-actions">
+
+                <a
+                    class="button button-gold"
+                    href="#properties"
+                    data-i18n="viewProperties">
+                    عرض الوحدات
+                </a>
+
+                <a
+                    class="button button-green general-whatsapp"
+                    href="#"
+                    target="_blank"
+                    rel="noopener">
+
+                    💬
+
+                    <span data-i18n="whatsapp">
+                        واتساب
+                    </span>
+
+                </a>
+
+                <a
+                    class="button button-dark"
+                    href="#add-property"
+                    data-i18n="addProperty">
+                    أضف عقارك
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <main>
+
+        <!-- العقارات والبحث -->
+        <section
+            id="properties"
+            class="section">
+
+            <div class="wrap">
+
+                <h2
+                    class="section-title"
+                    data-i18n="availableProperties">
+                    العقارات المتاحة
+                </h2>
+
+                <!-- البحث والفلترة -->
+                <div class="card filters">
+
+                    <input
+                        class="field"
+                        id="searchInput"
+                        type="search"
+                        autocomplete="off"
+                        placeholder="ابحث باسم العقار أو المنطقة">
+
+                    <select
+                        class="field"
+                        id="categoryFilter">
+
+                        <option value="">
+                            كل الفئات
+                        </option>
+
+                        <option value="بنات">
+                            بنات
+                        </option>
+
+                        <option value="شباب">
+                            شباب
+                        </option>
+
+                        <option value="عائلات">
+                            عائلات
+                        </option>
+
+                        <option value="مكس">
+                            مكس
+                        </option>
+
+                    </select>
+
+                    <select
+                        class="field"
+                        id="typeFilter">
+
+                        <option value="">
+                            كل أنواع الوحدات
+                        </option>
+
+                    </select>
+
+                    <input
+                        class="field"
+                        id="maximumPriceFilter"
+                        type="number"
+                        min="0"
+                        inputmode="numeric"
+                        placeholder="أقصى سعر">
+
+                    <button
+                        class="button button-dark"
+                        id="resetFiltersButton"
+                        type="button">
+                        إعادة ضبط
+                    </button>
+
+                </div>
+
+                <!-- نتيجة العقارات -->
+                <div
+                    id="propertiesContainer"
+                    class="properties-grid"
+                    aria-live="polite">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- نموذج إرسال عقار للمراجعة -->
+        <section
+            id="add-property"
+            class="section">
+
+            <div class="wrap">
+
+                <h2
+                    class="section-title"
+                    data-i18n="submitProperty">
+                    أرسل عقارك للمراجعة
+                </h2>
+
+                <form
+                    id="ownerPropertyForm"
+                    class="card property-submission-form"
+                    novalidate>
+
+                    <div class="form-grid">
+
+                        <!-- بيانات المرسل -->
+                        <input
+                            class="field"
+                            id="ownerName"
+                            name="ownerName"
+                            type="text"
+                            minlength="3"
+                            maxlength="80"
+                            autocomplete="name"
+                            required
+                            placeholder="الاسم الكامل">
+
+                        <input
+                            class="field"
+                            id="ownerPhone"
+                            name="ownerPhone"
+                            type="tel"
+                            minlength="8"
+                            maxlength="20"
+                            autocomplete="tel"
+                            inputmode="tel"
+                            required
+                            placeholder="رقم الهاتف">
+
+                        <select
+                            class="field"
+                            id="ownerRole"
+                            name="ownerRole"
+                            required>
+
+                            <option value="مالك عقار">
+                                مالك عقار
+                            </option>
+
+                            <option value="وسيط">
+                                وسيط
+                            </option>
+
+                            <option value="شركة">
+                                شركة
+                            </option>
+
+                        </select>
+
+                        <select
+                            class="field"
+                            id="ownerCategory"
+                            name="ownerCategory"
+                            required>
+
+                            <option value="بنات">
+                                بنات
+                            </option>
+
+                            <option value="شباب">
+                                شباب
+                            </option>
+
+                            <option value="عائلات">
+                                عائلات
+                            </option>
+
+                            <option value="مكس">
+                                مكس
+                            </option>
+
+                        </select>
+
+                        <!-- بيانات العقار -->
+                        <input
+                            class="field"
+                            id="ownerPropertyTitle"
+                            name="propertyTitle"
+                            type="text"
+                            minlength="3"
+                            maxlength="120"
+                            required
+                            placeholder="عنوان العقار">
+
+                        <select
+                            class="field"
+                            id="ownerPropertyType"
+                            name="propertyType"
+                            required>
+
+                            <option value="">
+                                اختر نوع الوحدة
+                            </option>
+
+                            <option value="غرفة ماستر">
+                                غرفة ماستر
+                            </option>
+
+                            <option value="غرفة خاصة">
+                                غرفة خاصة
+                            </option>
+
+                            <option value="غرفة مشتركة">
+                                غرفة مشتركة
+                            </option>
+
+                            <option value="بارتيشن">
+                                بارتيشن
+                            </option>
+
+                            <option value="سرير بنات">
+                                سرير بنات
+                            </option>
+
+                            <option value="سرير شباب">
+                                سرير شباب
+                            </option>
+
+                            <option value="استوديو">
+                                استوديو
+                            </option>
+
+                            <option value="شقة">
+                                شقة
+                            </option>
+
+                        </select>
+
+                        <select
+                            class="field"
+                            id="ownerPropertyArea"
+                            name="propertyArea"
+                            required>
+
+                            <option value="">
+                                اختر المنطقة
+                            </option>
+
+                            <option value="كورنيش عجمان">
+                                كورنيش عجمان
+                            </option>
+
+                            <option value="النعيمية 1">
+                                النعيمية 1
+                            </option>
+
+                            <option value="النعيمية 2">
+                                النعيمية 2
+                            </option>
+
+                            <option value="النعيمية 3">
+                                النعيمية 3
+                            </option>
+
+                            <option value="الراشدية 1">
+                                الراشدية 1
+                            </option>
+
+                            <option value="الراشدية 2">
+                                الراشدية 2
+                            </option>
+
+                            <option value="الراشدية 3">
+                                الراشدية 3
+                            </option>
+
+                            <option value="البستان">
+                                البستان
+                            </option>
+
+                            <option value="الرميلة 1">
+                                الرميلة 1
+                            </option>
+
+                            <option value="الرميلة 2">
+                                الرميلة 2
+                            </option>
+
+                            <option value="الجرف 1">
+                                الجرف 1
+                            </option>
+
+                            <option value="الجرف 2">
+                                الجرف 2
+                            </option>
+
+                            <option value="الجرف 3">
+                                الجرف 3
+                            </option>
+
+                            <option value="الروضة 1">
+                                الروضة 1
+                            </option>
+
+                            <option value="الروضة 2">
+                                الروضة 2
+                            </option>
+
+                            <option value="الروضة 3">
+                                الروضة 3
+                            </option>
+
+                            <option value="المويهات 1">
+                                المويهات 1
+                            </option>
+
+                            <option value="المويهات 2">
+                                المويهات 2
+                            </option>
+
+                            <option value="المويهات 3">
+                                المويهات 3
+                            </option>
+
+                            <option value="الحميدية 1">
+                                الحميدية 1
+                            </option>
+
+                            <option value="الحميدية 2">
+                                الحميدية 2
+                            </option>
+
+                            <option value="الحليو 1">
+                                الحليو 1
+                            </option>
+
+                            <option value="الحليو 2">
+                                الحليو 2
+                            </option>
+
+                            <option value="مشيرف">
+                                مشيرف
+                            </option>
+
+                            <option value="الزهراء">
+                                الزهراء
+                            </option>
+
+                            <option value="العالية">
+                                العالية
+                            </option>
+
+                            <option value="مدينة الإمارات">
+                                مدينة الإمارات
+                            </option>
+
+                            <option value="شارع الملك فيصل">
+                                شارع الملك فيصل
+                            </option>
+
+                            <option value="منطقة أخرى">
+                                منطقة أخرى
+                            </option>
+
+                        </select>
+
+                        <input
+                            class="field"
+                            id="ownerPropertyPrice"
+                            name="propertyPrice"
+                            type="number"
+                            min="50"
+                            max="500000"
+                            step="1"
+                            inputmode="numeric"
+                            required
+                            placeholder="السعر الشهري بالدرهم">
+
+                        <textarea
+                            class="field full-width"
+                            id="ownerPropertyDescription"
+                            name="propertyDescription"
+                            rows="5"
+                            minlength="12"
+                            maxlength="1500"
+                            required
+                            placeholder="تفاصيل العقار والمميزات"></textarea>
+
+                        <!-- الصور -->
+                        <label
+                            class="upload-area full-width"
+                            for="ownerPropertyImages">
+
+                            📷 اختر صور العقار
+
+                            <br>
+
+                            <span class="muted">
+                                يمكنك اختيار حتى 12 صورة، والصورة الأولى ستكون الغلاف
+                            </span>
+
+                        </label>
+
+                        <input
+                            id="ownerPropertyImages"
+                            name="propertyImages"
+                            type="file"
+                            accept="image/jpeg,image/png,image/webp"
+                            multiple
+                            hidden>
+
+                        <div
+                            id="ownerImagePreview"
+                            class="image-preview full-width">
+                        </div>
+
+                        <!-- حقل حماية من الطلبات الآلية -->
+                        <input
+                            class="hidden"
+                            id="websiteTrap"
+                            name="website"
+                            type="text"
+                            autocomplete="off"
+                            tabindex="-1"
+                            aria-hidden="true">
+
+                        <button
+                            class="button button-gold full-width"
+                            type="submit"
+                            id="submitOwnerPropertyButton"
+                            data-i18n="sendForReview">
+                            إرسال العقار للمراجعة
+                        </button>
+
+                    </div>
+
+                    <div
+                        id="ownerFormMessage"
+                        class="notice hidden"
+                        role="status"
+                        aria-live="polite">
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- قسم التواصل -->
+        <section
+            id="contact"
+            class="section">
+
+            <div class="wrap">
+
+                <h2
+                    class="section-title"
+                    data-i18n="contact">
+                    تواصل معنا
+                </h2>
+
+                <div class="contact-grid">
+
+                    <a href="tel:+971564936267">
+
+                        <div class="card contact-item">
+
+                            <span style="font-size: 30px;">
+                                📞
+                            </span>
+
+                            <strong>
+                                +971 56 493 6267
+                            </strong>
+
+                            <span class="muted">
+                                اتصال الإمارات
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                    <a href="tel:+96875545468">
+
+                        <div class="card contact-item">
+
+                            <span style="font-size: 30px;">
+                                📞
+                            </span>
+
+                            <strong>
+                                +968 75545468
+                            </strong>
+
+                            <span class="muted">
+                                اتصال عُمان
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                    <a
+                        class="general-whatsapp"
+                        href="#"
+                        target="_blank"
+                        rel="noopener">
+
+                        <div class="card contact-item">
+
+                            <span style="font-size: 30px;">
+                                💬
+                            </span>
+
+                            <strong>
+                                WhatsApp
+                            </strong>
+
+                            <span class="muted">
+                                +968 75545468
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                    <a
+                        href="mailto:alkhawajarealestate328@gmail.com">
+
+                        <div class="card contact-item">
+
+                            <span style="font-size: 30px;">
+                                ✉️
+                            </span>
+
+                            <strong>
+                                البريد الإلكتروني
+                            </strong>
+
+                            <span class="muted">
+                                alkhawajarealestate328@gmail.com
+                            </span>
+
+                        </div>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- التذييل -->
+    <footer>
+
+        <div class="wrap">
+
+            ©
+
+            <span id="currentYear"></span>
+
+            Al-Khawaja Real Estate
+
+        </div>
+
+    </footer>
+
+
+    <!-- زر واتساب العائم -->
+    <a
+        class="floating-whatsapp general-whatsapp"
+        href="#"
+        target="_blank"
+        rel="noopener"
+        aria-label="WhatsApp">
+        💬
+    </a>
+    <!-- إعداد كلمة مرور الإدارة لأول مرة -->
+    <div
+        id="adminSetupModal"
+        class="modal hidden">
+
+        <div class="card modal-card">
+
+            <h2>
+                إعداد لوحة الإدارة لأول مرة
+            </h2>
+
+            <p class="muted">
+                أنشئ كلمة مرور خاصة بك. لا توجد كلمة مرور افتراضية داخل الموقع.
+            </p>
+
+            <input
+                class="field"
+                id="setupPassword"
+                type="password"
+                minlength="10"
+                autocomplete="new-password"
+                placeholder="كلمة مرور قوية، 10 أحرف على الأقل">
+
+            <input
+                class="field"
+                id="confirmSetupPassword"
+                type="password"
+                minlength="10"
+                autocomplete="new-password"
+                placeholder="تأكيد كلمة المرور">
+
+            <button
+                class="button button-gold"
+                id="createAdminPasswordButton"
+                type="button">
+                إنشاء كلمة مرور الإدارة
+            </button>
+
+            <p
+                id="adminSetupMessage"
+                class="muted"
+                aria-live="polite">
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- شاشة تسجيل دخول الإدارة -->
+    <div
+        id="adminLoginModal"
+        class="modal hidden">
+
+        <div class="card modal-card">
+
+            <h2>
+                دخول لوحة الإدارة
+            </h2>
+
+            <p class="muted">
+                لوحة الإدارة خاصة بمدير الموقع فقط.
+            </p>
+
+            <input
+                class="field"
+                id="adminLoginPassword"
+                type="password"
+                autocomplete="current-password"
+                placeholder="كلمة المرور">
+
+            <button
+                class="button button-gold"
+                id="adminLoginButton"
+                type="button">
+                دخول
+            </button>
+
+            <button
+                class="button button-dark"
+                id="closeAdminLoginButton"
+                type="button">
+                إلغاء
+            </button>
+
+            <p
+                id="adminLoginMessage"
+                class="muted"
+                aria-live="polite">
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- لوحة الإدارة الكاملة -->
+    <div
+        id="adminShell"
+        class="admin-shell hidden">
+
+        <!-- رأس لوحة الإدارة -->
+        <div class="admin-topbar">
+
+            <div class="wrap admin-header">
+
+                <strong>
+                    Al-Khawaja Real Estate · لوحة الإدارة
+                </strong>
+
+                <div class="actions">
+
+                    <button
+                        class="button button-dark"
+                        id="viewWebsiteButton"
+                        type="button">
+                        عرض الموقع
+                    </button>
+
+                    <button
+                        class="button button-danger"
+                        id="adminLogoutButton"
+                        type="button">
+                        تسجيل الخروج
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="admin-layout">
+
+            <!-- قائمة لوحة الإدارة -->
+            <aside class="admin-sidebar">
+
+                <button
+                    class="button button-dark"
+                    type="button"
+                    data-admin-page="dashboard">
+                    الرئيسية
+                </button>
+
+                <button
+                    class="button button-dark"
+                    type="button"
+                    data-admin-page="properties">
+                    إدارة العقارات
+                </button>
+
+                <button
+                    class="button button-dark"
+                    type="button"
+                    data-admin-page="requests">
+                    طلبات العقارات
+                </button>
+
+                <button
+                    class="button button-dark"
+                    type="button"
+                    data-admin-page="settings">
+                    الإعدادات
+                </button>
+
+                <button
+                    class="button button-dark"
+                    type="button"
+                    data-admin-page="logs">
+                    سجل الأخطاء
+                </button>
+
+            </aside>
+
+
+            <!-- محتوى لوحة الإدارة -->
+            <div class="admin-content">
+
+                <!-- الصفحة الرئيسية للوحة -->
+                <section
+                    id="adminPageDashboard"
+                    class="admin-page active">
+
+                    <h2>
+                        الرئيسية
+                    </h2>
+
+                    <div class="statistics-grid">
+
+                        <div class="card statistic-card">
+
+                            <strong id="publishedPropertiesCount">
+                                0
+                            </strong>
+
+                            <span>
+                                عقار منشور
+                            </span>
+
+                        </div>
+
+                        <div class="card statistic-card">
+
+                            <strong id="pendingRequestsCount">
+                                0
+                            </strong>
+
+                            <span>
+                                طلب معلق
+                            </span>
+
+                        </div>
+
+                        <div class="card statistic-card">
+
+                            <strong id="systemLogsCount">
+                                0
+                            </strong>
+
+                            <span>
+                                سجل نظام
+                            </span>
+
+                        </div>
+
+                        <div class="card statistic-card">
+
+                            <strong id="domainStatus">
+                                غير محدد
+                            </strong>
+
+                            <span>
+                                حالة النطاق
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- إدارة العقارات -->
+                <section
+                    id="adminPageProperties"
+                    class="admin-page">
+
+                    <h2>
+                        إدارة العقارات
+                    </h2>
+
+                    <!-- نموذج إضافة أو تعديل عقار -->
+                    <form
+                        id="adminPropertyForm"
+                        class="card"
+                        novalidate>
+
+                        <input
+                            id="editingPropertyId"
+                            type="hidden">
+
+                        <div class="form-grid">
+
+                            <input
+                                class="field"
+                                id="adminPropertyTitle"
+                                type="text"
+                                minlength="3"
+                                maxlength="120"
+                                required
+                                placeholder="عنوان العقار">
+
+                            <select
+                                class="field"
+                                id="adminPropertyType"
+                                required>
+
+                                <option value="">
+                                    اختر نوع الوحدة
+                                </option>
+
+                                <option value="غرفة ماستر">
+                                    غرفة ماستر
+                                </option>
+
+                                <option value="غرفة خاصة">
+                                    غرفة خاصة
+                                </option>
+
+                                <option value="غرفة مشتركة">
+                                    غرفة مشتركة
+                                </option>
+
+                                <option value="بارتيشن">
+                                    بارتيشن
+                                </option>
+
+                                <option value="سرير بنات">
+                                    سرير بنات
+                                </option>
+
+                                <option value="سرير شباب">
+                                    سرير شباب
+                                </option>
+
+                                <option value="استوديو">
+                                    استوديو
+                                </option>
+
+                                <option value="شقة">
+                                    شقة
+                                </option>
+
+                            </select>
+
+                            <select
+                                class="field"
+                                id="adminPropertyCategory"
+                                required>
+
+                                <option value="بنات">
+                                    بنات
+                                </option>
+
+                                <option value="شباب">
+                                    شباب
+                                </option>
+
+                                <option value="عائلات">
+                                    عائلات
+                                </option>
+
+                                <option value="مكس">
+                                    مكس
+                                </option>
+
+                            </select>
+
+                            <select
+                                class="field"
+                                id="adminPropertyArea"
+                                required>
+
+                                <option value="">
+                                    اختر المنطقة
+                                </option>
+
+                                <option value="كورنيش عجمان">
+                                    كورنيش عجمان
+                                </option>
+
+                                <option value="النعيمية 1">
+                                    النعيمية 1
+                                </option>
+
+                                <option value="النعيمية 2">
+                                    النعيمية 2
+                                </option>
+
+                                <option value="النعيمية 3">
+                                    النعيمية 3
+                                </option>
+
+                                <option value="الراشدية 1">
+                                    الراشدية 1
+                                </option>
+
+                                <option value="الراشدية 2">
+                                    الراشدية 2
+                                </option>
+
+                                <option value="الراشدية 3">
+                                    الراشدية 3
+                                </option>
+
+                                <option value="البستان">
+                                    البستان
+                                </option>
+
+                                <option value="الرميلة 1">
+                                    الرميلة 1
+                                </option>
+
+                                <option value="الرميلة 2">
+                                    الرميلة 2
+                                </option>
+
+                                <option value="الجرف 1">
+                                    الجرف 1
+                                </option>
+
+                                <option value="الجرف 2">
+                                    الجرف 2
+                                </option>
+
+                                <option value="الجرف 3">
+                                    الجرف 3
+                                </option>
+
+                                <option value="الروضة 1">
+                                    الروضة 1
+                                </option>
+
+                                <option value="الروضة 2">
+                                    الروضة 2
+                                </option>
+
+                                <option value="الروضة 3">
+                                    الروضة 3
+                                </option>
+
+                                <option value="المويهات 1">
+                                    المويهات 1
+                                </option>
+
+                                <option value="المويهات 2">
+                                    المويهات 2
+                                </option>
+
+                                <option value="المويهات 3">
+                                    المويهات 3
+                                </option>
+
+                                <option value="الحميدية 1">
+                                    الحميدية 1
+                                </option>
+
+                                <option value="الحميدية 2">
+                                    الحميدية 2
+                                </option>
+
+                                <option value="الحليو 1">
+                                    الحليو 1
+                                </option>
+
+                                <option value="الحليو 2">
+                                    الحليو 2
+                                </option>
+
+                                <option value="مشيرف">
+                                    مشيرف
+                                </option>
+
+                                <option value="الزهراء">
+                                    الزهراء
+                                </option>
+
+                                <option value="العالية">
+                                    العالية
+                                </option>
+
+                                <option value="مدينة الإمارات">
+                                    مدينة الإمارات
+                                </option>
+
+                                <option value="شارع الملك فيصل">
+                                    شارع الملك فيصل
+                                </option>
+
+                                <option value="منطقة أخرى">
+                                    منطقة أخرى
+                                </option>
+
+                            </select>
+
+                            <input
+                                class="field"
+                                id="adminPropertyPrice"
+                                type="number"
+                                min="50"
+                                max="500000"
+                                step="1"
+                                inputmode="numeric"
+                                required
+                                placeholder="السعر الشهري">
+
+                            <select
+                                class="field"
+                                id="adminPropertyStatus"
+                                required>
+
+                                <option value="available">
+                                    متاح الآن
+                                </option>
+
+                                <option value="reserved">
+                                    محجوز
+                                </option>
+
+                                <option value="rented">
+                                    تم التأجير
+                                </option>
+
+                            </select>
+
+                            <label
+                                class="upload-area full-width"
+                                for="adminPropertyImages">
+
+                                📷 إضافة أو استبدال صور العقار
+
+                                <br>
+
+                                <span class="muted">
+                                    إذا لم تختر صورًا جديدة، ستبقى الصور القديمة
+                                </span>
+
+                            </label>
+
+                            <input
+                                id="adminPropertyImages"
+                                type="file"
+                                accept="image/jpeg,image/png,image/webp"
+                                multiple
+                                hidden>
+
+                            <div
+                                id="adminImagePreview"
+                                class="image-preview full-width">
+                            </div>
+
+                            <textarea
+                                class="field full-width"
+                                id="adminPropertyDescription"
+                                rows="4"
+                                maxlength="1500"
+                                placeholder="وصف العقار والمميزات"></textarea>
+
+                            <button
+                                class="button button-gold"
+                                id="saveAdminPropertyButton"
+                                type="submit">
+                                حفظ العقار
+                            </button>
+
+                            <button
+                                class="button button-dark"
+                                id="cancelPropertyEditButton"
+                                type="button">
+                                إلغاء التعديل
+                            </button>
+
+                        </div>
+
+                        <div
+                            id="adminPropertyMessage"
+                            class="notice hidden"
+                            aria-live="polite">
+                        </div>
+
+                    </form>
+
+
+                    <!-- قائمة العقارات داخل الإدارة -->
+                    <div
+                        id="adminPropertiesList"
+                        class="admin-list">
+                    </div>
+
+                </section>
+
+
+                <!-- طلبات الملاك والوسطاء -->
+                <section
+                    id="adminPageRequests"
+                    class="admin-page">
+
+                    <h2>
+                        طلبات العقارات الجديدة
+                    </h2>
+
+                    <p class="muted">
+                        لن يظهر أي طلب للزوار قبل الضغط على «قبول ونشر».
+                    </p>
+
+                    <div
+                        id="adminRequestsList"
+                        class="admin-list">
+                    </div>
+
+                </section>
+
+
+                <!-- الإعدادات -->
+                <section
+                    id="adminPageSettings"
+                    class="admin-page">
+
+                    <h2>
+                        إعدادات الموقع
+                    </h2>
+
+                    <!-- إعداد النطاق -->
+                    <div class="card">
+
+                        <h3>
+                            إعداد النطاق
+                        </h3>
+
+                        <p class="muted">
+                            اترك الحقل فارغًا حاليًا. عند شراء نطاق، اكتب الرابط كاملًا مثل:
+                            https://example.com
+                        </p>
+
+                        <input
+                            class="field"
+                            id="siteDomainInput"
+                            type="url"
+                            inputmode="url"
+                            autocomplete="url"
+                            placeholder="https://example.com">
+
+                        <button
+                            class="button button-gold"
+                            id="saveSiteDomainButton"
+                            type="button">
+                            حفظ النطاق
+                        </button>
+
+                        <p class="muted">
+
+                            النطاق المحفوظ:
+
+                            <span id="currentDomainLabel">
+                                غير محدد
+                            </span>
+
+                        </p>
+
+                    </div>
+
+
+                    <!-- تغيير كلمة المرور -->
+                    <div class="card">
+
+                        <h3>
+                            تغيير كلمة مرور الإدارة
+                        </h3>
+
+                        <input
+                            class="field"
+                            id="newAdminPassword"
+                            type="password"
+                            minlength="10"
+                            autocomplete="new-password"
+                            placeholder="كلمة مرور جديدة، 10 أحرف على الأقل">
+
+                        <input
+                            class="field"
+                            id="confirmNewAdminPassword"
+                            type="password"
+                            minlength="10"
+                            autocomplete="new-password"
+                            placeholder="تأكيد كلمة المرور الجديدة">
+
+                        <button
+                            class="button button-gold"
+                            id="changeAdminPasswordButton"
+                            type="button">
+                            تغيير كلمة المرور
+                        </button>
+
+                        <p
+                            id="changePasswordMessage"
+                            class="muted"
+                            aria-live="polite">
+                        </p>
+
+                    </div>
+
+
+                    <!-- النسخ الاحتياطي -->
+                    <div class="card">
+
+                        <h3>
+                            النسخ الاحتياطي
+                        </h3>
+
+                        <p class="muted">
+                            استخدم النسخ الاحتياطي لنقل العقارات والطلبات والإعدادات إلى جهاز آخر.
+                        </p>
+
+                        <div class="actions">
+
+                            <button
+                                class="button button-dark"
+                                id="exportBackupButton"
+                                type="button">
+                                تنزيل نسخة احتياطية
+                            </button>
+
+                            <label
+                                class="button button-dark"
+                                for="importBackupInput">
+                                استيراد نسخة
+                            </label>
+
+                            <input
+                                id="importBackupInput"
+                                type="file"
+                                accept="application/json"
+                                hidden>
+
+                        </div>
+
+                        <p
+                            id="backupMessage"
+                            class="muted"
+                            aria-live="polite">
+                        </p>
+
+                    </div>
+
+
+                    <!-- مسح بيانات الموقع -->
+                    <div class="card">
+
+                        <h3>
+                            صيانة البيانات
+                        </h3>
+
+                        <p class="muted">
+                            استخدم هذا الخيار فقط عند حدوث مشكلة في البيانات المحلية.
+                        </p>
+
+                        <button
+                            class="button button-danger"
+                            id="resetWebsiteDataButton"
+                            type="button">
+                            إعادة ضبط العقارات والطلبات
+                        </button>
+
+                    </div>
+
+                </section>
+
+
+                <!-- سجل الأخطاء -->
+                <section
+                    id="adminPageLogs"
+                    class="admin-page">
+
+                    <h2>
+                        سجل الأخطاء والأحداث
+                    </h2>
+
+                    <div class="actions">
+
+                        <button
+                            class="button button-dark"
+                            id="runHealthCheckButton"
+                            type="button">
+                            تشغيل فحص الموقع
+                        </button>
+
+                        <button
+                            class="button button-danger"
+                            id="clearLogsButton"
+                            type="button">
+                            مسح السجل
+                        </button>
+
+                    </div>
+
+                    <div
+                        id="systemLogsList"
+                        style="margin-top: 16px;">
+                    </div>
+
+                </section>
+
+            </div>
+
+        </div>
+
+    </div>
+<script>
+"use strict";
+
+/* =========================================================
+   إعدادات وثوابت الموقع
+========================================================= */
+
+const STORAGE_KEYS = {
+    properties: "ak_properties_v3",
+    requests: "ak_requests_v3",
+    settings: "ak_settings_v3",
+    logs: "ak_logs_v3",
+    adminAuth: "ak_admin_auth_v3",
+    loginAttempts: "ak_login_attempts_v3",
+    loginLock: "ak_login_lock_v3"
+};
+
+const WHATSAPP_NUMBER = "96875545468";
+
+const DEFAULT_SETTINGS = {
+    siteDomain: "",
+    language: "ar"
+};
+
+const DEFAULT_PROPERTIES = [
+    {
+        id: "property-1",
+        title: "سرير بنات للإيجار",
+        type: "سرير بنات",
+        category: "بنات",
+        area: "النعيمية 2",
+        price: 550,
+        status: "available",
+        description:
+            "مساحة واسعة، شامل الفواتير، وصيانة على مدار الشهر.",
+        images: [],
+        createdAt: new Date().toISOString()
+    },
+    {
+        id: "property-2",
+        title: "بارتيشن بنات بشباك",
+        type: "بارتيشن",
+        category: "بنات",
+        area: "كورنيش عجمان",
+        price: 1250,
+        status: "available",
+        description:
+            "بارتيشن بشباك ومساحة واسعة، شامل الفواتير.",
+        images: [],
+        createdAt: new Date().toISOString()
+    }
+];
+
+const TRANSLATIONS = {
+    ar: {
+        heroDescription:
+            "غرف وبارتيشن وأسرة للإيجار الشهري في عجمان",
+        viewProperties: "عرض الوحدات",
+        properties: "العقارات",
+        addProperty: "أضف عقارك",
+        contact: "تواصل معنا",
+        whatsapp: "واتساب",
+        availableProperties: "العقارات المتاحة",
+        submitProperty: "أرسل عقارك للمراجعة",
+        sendForReview: "إرسال العقار للمراجعة"
+    },
+
+    en: {
+        heroDescription:
+            "Rooms, partitions and beds for monthly rent in Ajman",
+        viewProperties: "View properties",
+        properties: "Properties",
+        addProperty: "List your property",
+        contact: "Contact us",
+        whatsapp: "WhatsApp",
+        availableProperties: "Available properties",
+        submitProperty: "Submit your property for review",
+        sendForReview: "Send property for review"
+    },
+
+    ur: {
+        heroDescription:
+            "عجمان میں ماہانہ کرائے کے لیے کمرے، پارٹیشن اور بیڈ",
+        viewProperties: "جائیدادیں دیکھیں",
+        properties: "جائیدادیں",
+        addProperty: "اپنی جائیداد شامل کریں",
+        contact: "رابطہ کریں",
+        whatsapp: "واٹس ایپ",
+        availableProperties: "دستیاب جائیدادیں",
+        submitProperty:
+            "اپنی جائیداد جائزے کے لیے بھیجیں",
+        sendForReview: "جائزے کے لیے بھیجیں"
+    },
+
+    hi: {
+        heroDescription:
+            "अजमान में मासिक किराये के लिए कमरे, पार्टिशन और बेड",
+        viewProperties: "संपत्तियां देखें",
+        properties: "संपत्तियां",
+        addProperty: "अपनी संपत्ति जोड़ें",
+        contact: "संपर्क करें",
+        whatsapp: "व्हाट्सऐप",
+        availableProperties: "उपलब्ध संपत्तियां",
+        submitProperty:
+            "अपनी संपत्ति समीक्षा के लिए भेजें",
+        sendForReview: "समीक्षा के लिए भेजें"
+    }
+};
+
+
+/* =========================================================
+   متغيرات مؤقتة
+========================================================= */
+
+let selectedOwnerImages = [];
+let selectedAdminImages = [];
+let existingAdminImages = [];
+
+
+/* =========================================================
+   أدوات مختصرة
+========================================================= */
+
+function getElement(selector) {
+    return document.querySelector(selector);
+}
+
+function getAllElements(selector) {
+    return Array.from(
+        document.querySelectorAll(selector)
+    );
+}
+
+function escapeHtml(value) {
+    return String(value ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+}
+
+function createId(prefix) {
+    return (
+        prefix +
+        "-" +
+        Date.now() +
+        "-" +
+        Math.random()
+            .toString(36)
+            .slice(2, 9)
+    );
+}
+
+
+/* =========================================================
+   قراءة وحفظ LocalStorage بأمان
+========================================================= */
+
+function readStorage(key, fallbackValue) {
+    try {
+        const savedValue =
+            localStorage.getItem(key);
+
+        if (!savedValue) {
+            return fallbackValue;
+        }
+
+        return JSON.parse(savedValue);
+    } catch (error) {
+        localStorage.setItem(
+            key,
+            JSON.stringify(fallbackValue)
+        );
+
+        addSystemLog(
+            "تم إصلاح بيانات تالفة: " + key,
+            "repair"
+        );
+
+        return fallbackValue;
+    }
+}
+
+function writeStorage(key, value) {
+    try {
+        localStorage.setItem(
+            key,
+            JSON.stringify(value)
+        );
+
+        return true;
+    } catch (error) {
+        addSystemLog(
+            "تعذر حفظ البيانات. قد تكون الصور كثيرة أو مساحة التخزين ممتلئة.",
+            "storage"
+        );
+
+        alert(
+            "تعذر حفظ البيانات. قلّل عدد الصور أو حجمها ثم حاول مجددًا."
+        );
+
+        return false;
+    }
+}
+
+function getProperties() {
+    return readStorage(
+        STORAGE_KEYS.properties,
+        DEFAULT_PROPERTIES
+    );
+}
+
+function saveProperties(properties) {
+    return writeStorage(
+        STORAGE_KEYS.properties,
+        properties
+    );
+}
+
+function getPropertyRequests() {
+    return readStorage(
+        STORAGE_KEYS.requests,
+        []
+    );
+}
+
+function savePropertyRequests(requests) {
+    return writeStorage(
+        STORAGE_KEYS.requests,
+        requests
+    );
+}
+
+function getSettings() {
+    return {
+        ...DEFAULT_SETTINGS,
+        ...readStorage(
+            STORAGE_KEYS.settings,
+            {}
+        )
+    };
+}
+
+function saveSettings(settings) {
+    return writeStorage(
+        STORAGE_KEYS.settings,
+        settings
+    );
+}
+
+function getSystemLogs() {
+    return readStorage(
+        STORAGE_KEYS.logs,
+        []
+    );
+}
+
+
+/* =========================================================
+   سجل الأخطاء والأحداث
+========================================================= */
+
+function addSystemLog(message, type = "info") {
+    try {
+        const logs = readStorage(
+            STORAGE_KEYS.logs,
+            []
+        );
+
+        logs.unshift({
+            id: createId("log"),
+            type,
+            message: String(message).slice(0, 700),
+            time: new Date().toLocaleString("ar-AE")
+        });
+
+        localStorage.setItem(
+            STORAGE_KEYS.logs,
+            JSON.stringify(
+                logs.slice(0, 200)
+            )
+        );
+    } catch (error) {
+        console.error(
+            "Unable to save system log",
+            error
+        );
+    }
+}
+
+window.addEventListener(
+    "error",
+    function (event) {
+        addSystemLog(
+            event.message +
+            " - السطر: " +
+            (event.lineno || 0),
+            "javascript"
+        );
+    }
+);
+
+window.addEventListener(
+    "unhandledrejection",
+    function (event) {
+        addSystemLog(
+            String(
+                event.reason ||
+                "Unhandled Promise rejection"
+            ),
+            "promise"
+        );
+    }
+);
+
+
+/* =========================================================
+   تنظيف وإصلاح بيانات العقار
+========================================================= */
+
+function normalizeProperty(property, index = 0) {
+    const allowedCategories = [
+        "بنات",
+        "شباب",
+        "عائلات",
+        "مكس"
+    ];
+
+    const allowedStatuses = [
+        "available",
+        "reserved",
+        "rented"
+    ];
+
+    return {
+        id: String(
+            property?.id ||
+            createId("fixed-" + index)
+        ),
+
+        title:
+            String(
+                property?.title ||
+                "عقار بدون عنوان"
+            ).trim(),
+
+        type:
+            String(
+                property?.type ||
+                "وحدة سكنية"
+            ).trim(),
+
+        category:
+            allowedCategories.includes(
+                property?.category
+            )
+                ? property.category
+                : "مكس",
+
+        area:
+            String(
+                property?.area ||
+                "عجمان"
+            ).trim(),
+
+        price:
+            Math.max(
+                0,
+                Number(property?.price) || 0
+            ),
+
+        status:
+            allowedStatuses.includes(
+                property?.status
+            )
+                ? property.status
+                : "available",
+
+        description:
+            String(
+                property?.description || ""
+            ).trim(),
+
+        images:
+            Array.isArray(property?.images)
+                ? property.images.filter(
+                    image =>
+                        typeof image === "string"
+                )
+                : [],
+
+        createdAt:
+            property?.createdAt ||
+            new Date().toISOString()
+    };
+}
+
+function runWebsiteHealthCheck() {
+    try {
+        let properties = getProperties();
+
+        if (!Array.isArray(properties)) {
+            properties = [];
+        }
+
+        properties =
+            properties.map(normalizeProperty);
+
+        saveProperties(properties);
+
+        let requests =
+            getPropertyRequests();
+
+        if (!Array.isArray(requests)) {
+            requests = [];
+        }
+
+        savePropertyRequests(requests);
+
+        const settings = getSettings();
+
+        saveSettings(settings);
+
+        updateSeoLinks();
+
+        addSystemLog(
+            "تم تشغيل فحص الموقع بنجاح",
+            "health"
+        );
+
+        return true;
+    } catch (error) {
+        addSystemLog(
+            error.message,
+            "health-error"
+        );
+
+        return false;
+    }
+}
+
+
+/* =========================================================
+   واتساب
+========================================================= */
+
+function getGeneralWhatsAppUrl() {
+    const message =
+        "السلام عليكم فريق Al-Khawaja Real Estate\n\n" +
+        "أرغب بالاستفسار عن العقارات المعروضة في الموقع.";
+
+    return (
+        "https://wa.me/" +
+        WHATSAPP_NUMBER +
+        "?text=" +
+        encodeURIComponent(message)
+    );
+}
+
+function getPropertyWhatsAppUrl(property) {
+    const message =
+        "السلام عليكم فريق Al-Khawaja Real Estate\n\n" +
+        "أرغب بالاستفسار عن العقار التالي:\n\n" +
+        "🏠 العقار: " +
+        property.title +
+        "\n" +
+        "📍 المنطقة: " +
+        property.area +
+        "\n" +
+        "💰 السعر: " +
+        property.price +
+        " درهم شهريًا\n" +
+        "👥 الفئة: " +
+        property.category;
+
+    return (
+        "https://wa.me/" +
+        WHATSAPP_NUMBER +
+        "?text=" +
+        encodeURIComponent(message)
+    );
+}
+
+function updateGeneralWhatsAppLinks() {
+    const whatsappUrl =
+        getGeneralWhatsAppUrl();
+
+    getAllElements(
+        ".general-whatsapp"
+    ).forEach(link => {
+        link.href = whatsappUrl;
+    });
+}
+
+
+/* =========================================================
+   عرض حالة العقار
+========================================================= */
+
+function getStatusText(status) {
+    if (status === "reserved") {
+        return "محجوز";
+    }
+
+    if (status === "rented") {
+        return "تم التأجير";
+    }
+
+    return "متاح الآن";
+}
+
+
+/* =========================================================
+   عرض العقارات والفلترة
+========================================================= */
+
+function updatePropertyTypeFilter(properties) {
+    const typeFilter =
+        getElement("#typeFilter");
+
+    const currentValue =
+        typeFilter.value;
+
+    const uniqueTypes = [
+        ...new Set(
+            properties
+                .map(property =>
+                    property.type
+                )
+                .filter(Boolean)
+        )
+    ];
+
+    typeFilter.innerHTML =
+        '<option value="">كل أنواع الوحدات</option>' +
+        uniqueTypes
+            .map(type =>
+                `<option value="${escapeHtml(type)}">
+                    ${escapeHtml(type)}
+                </option>`
+            )
+            .join("");
+
+    if (
+        uniqueTypes.includes(
+            currentValue
+        )
+    ) {
+        typeFilter.value =
+            currentValue;
+    }
+}
+
+function renderProperties() {
+    const container =
+        getElement("#propertiesContainer");
+
+    if (!container) {
+        return;
+    }
+
+    const properties =
+        getProperties();
+
+    updatePropertyTypeFilter(
+        properties
+    );
+
+    const searchText =
+        getElement("#searchInput")
+            .value
+            .trim()
+            .toLowerCase();
+
+    const selectedCategory =
+        getElement("#categoryFilter")
+            .value;
+
+    const selectedType =
+        getElement("#typeFilter")
+            .value;
+
+    const maximumPrice =
+        Number(
+            getElement(
+                "#maximumPriceFilter"
+            ).value
+        ) || Infinity;
+
+    const filteredProperties =
+        properties.filter(property => {
+            const searchableText =
+                (
+                    property.title +
+                    " " +
+                    property.area +
+                    " " +
+                    property.type +
+                    " " +
+                    property.description
+                ).toLowerCase();
+
+            const matchesSearch =
+                searchableText.includes(
+                    searchText
+                );
+
+            const matchesCategory =
+                !selectedCategory ||
+                property.category ===
+                    selectedCategory;
+
+            const matchesType =
+                !selectedType ||
+                property.type ===
+                    selectedType;
+
+            const matchesPrice =
+                property.price <=
+                maximumPrice;
+
+            return (
+                matchesSearch &&
+                matchesCategory &&
+                matchesType &&
+                matchesPrice
+            );
+        });
+
+    if (
+        filteredProperties.length === 0
+    ) {
+        container.innerHTML =
+            '<div class="card empty-message">' +
+            "لا توجد عقارات مطابقة" +
+            "</div>";
+
+        return;
+    }
+
+    container.innerHTML =
+        filteredProperties
+            .map(property => {
+                const coverImage =
+                    property.images[0];
+
+                const imageHtml =
+                    coverImage
+                        ? `
+                            <img
+                                src="${coverImage}"
+                                alt="${escapeHtml(
+                                    property.title
+                                )}">
+                          `
+                        : `
+                            <div class="empty-message">
+                                📷 صور الوحدة قادمة قريبًا
+                            </div>
+                          `;
+
+                return `
+                    <article
+                        class="card property-card">
+
+                        <div
+                            class="property-gallery">
+
+                            ${imageHtml}
+
+                            <span
+                                class="image-counter">
+
+                                ${
+                                    property
+                                        .images
+                                        .length
+                                }
+
+                                صور
+
+                            </span>
+
+                        </div>
+
+                        <div
+                            class="property-content">
+
+                            <div class="badges">
+
+                                <span
+                                    class="badge badge-available">
+
+                                    ${getStatusText(
+                                        property.status
+                                    )}
+
+                                </span>
+
+                                <span class="badge">
+                                    ${escapeHtml(
+                                        property.category
+                                    )}
+                                </span>
+
+                                <span class="badge">
+                                    ${escapeHtml(
+                                        property.type
+                                    )}
+                                </span>
+
+                            </div>
+
+                            <h3>
+                                ${escapeHtml(
+                                    property.title
+                                )}
+                            </h3>
+
+                            <div class="muted">
+                                📍
+                                ${escapeHtml(
+                                    property.area
+                                )}
+                            </div>
+
+                            <div
+                                class="property-price">
+
+                                ${Number(
+                                    property.price
+                                ).toLocaleString(
+                                    "ar-AE"
+                                )}
+
+                                درهم شهريًا
+
+                            </div>
+
+                            <p class="muted">
+                                ${escapeHtml(
+                                    property.description
+                                )}
+                            </p>
+
+                            <div class="actions">
+
+                                <a
+                                    class="button button-green"
+                                    href="${getPropertyWhatsAppUrl(
+                                        property
+                                    )}"
+                                    target="_blank"
+                                    rel="noopener">
+
+                                    💬 واتساب
+
+                                </a>
+
+                                <a
+                                    class="button button-gold"
+                                    href="tel:+971564936267">
+
+                                    📞 اتصال
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+                `;
+            })
+            .join("");
+}
+
+
+/* =========================================================
+   ضغط وتحويل الصور
+========================================================= */
+
+async function convertImageFileToDataUrl(
+    file,
+    maximumDimension = 1200,
+    quality = 0.78
+) {
+    if (
+        !file.type.startsWith(
+            "image/"
+        )
+    ) {
+        throw new Error(
+            "الملف المحدد ليس صورة."
+        );
+    }
+
+    if (
+        file.size >
+        12 * 1024 * 1024
+    ) {
+        throw new Error(
+            "حجم الصورة يتجاوز 12MB."
+        );
+    }
+
+    const temporaryUrl =
+        URL.createObjectURL(file);
+
+    try {
+        const image =
+            await new Promise(
+                (resolve, reject) => {
+                    const imageElement =
+                        new Image();
+
+                    imageElement.onload =
+                        function () {
+                            resolve(
+                                imageElement
+                            );
+                        };
+
+                    imageElement.onerror =
+                        function () {
+                            reject(
+                                new Error(
+                                    "تعذر قراءة الصورة."
+                                )
+                            );
+                        };
+
+                    imageElement.src =
+                        temporaryUrl;
+                }
+            );
+
+        const scale =
+            Math.min(
+                1,
+                maximumDimension /
+                Math.max(
+                    image.width,
+                    image.height
+                )
+            );
+
+        const canvas =
+            document.createElement(
+                "canvas"
+            );
+
+        canvas.width =
+            Math.round(
+                image.width * scale
+            );
+
+        canvas.height =
+            Math.round(
+                image.height * scale
+            );
+
+        const context =
+            canvas.getContext("2d");
+
+        context.drawImage(
+            image,
+            0,
+            0,
+            canvas.width,
+            canvas.height
+        );
+
+        return canvas.toDataURL(
+            "image/jpeg",
+            quality
+        );
+    } finally {
+        URL.revokeObjectURL(
+            temporaryUrl
+        );
+    }
+}
+
+
+/* =========================================================
+   معاينة وترتيب الصور المختارة
+========================================================= */
+
+function renderSelectedImagePreview(
+    files,
+    container,
+    isAdmin = false
+) {
+    container.innerHTML = "";
+
+    files.forEach(
+        (file, index) => {
+            const temporaryUrl =
+                URL.createObjectURL(file);
+
+            const previewItem =
+                document.createElement(
+                    "div"
+                );
+
+            previewItem.className =
+                "preview-item";
+
+            previewItem.innerHTML = `
+                <img
+                    src="${temporaryUrl}"
+                    alt="معاينة صورة">
+
+                <div
+                    class="preview-actions">
+
+                    <button
+                        type="button"
+                        data-image-action="up"
+                        data-image-index="${index}">
+                        ↑
+                    </button>
+
+                    <button
+                        type="button"
+                        data-image-action="down"
+                        data-image-index="${index}">
+                        ↓
+                    </button>
+
+                    <button
+                        type="button"
+                        data-image-action="remove"
+                        data-image-index="${index}">
+                        ×
+                    </button>
+
+                </div>
+
+                ${
+                    index === 0
+                        ? `
+                            <div
+                                style="
+                                    color: #e5bd4b;
+                                    font-size: 12px;
+                                    text-align: center;
+                                ">
+                                صورة الغلاف
+                            </div>
+                          `
+                        : ""
+                }
+            `;
+
+            container.appendChild(
+                previewItem
+            );
+        }
+    );
+
+    container.onclick =
+        function (event) {
+            const selectedButton =
+                event.target.closest(
+                    "button"
+                );
+
+            if (!selectedButton) {
+                return;
+            }
+
+            const action =
+                selectedButton.dataset
+                    .imageAction;
+
+            const index =
+                Number(
+                    selectedButton.dataset
+                        .imageIndex
+                );
+
+            const targetArray =
+                isAdmin
+                    ? selectedAdminImages
+                    : selectedOwnerImages;
+
+            if (action === "remove") {
+                targetArray.splice(
+                    index,
+                    1
+                );
+            }
+
+            if (
+                action === "up" &&
+                index > 0
+            ) {
+                [
+                    targetArray[index - 1],
+                    targetArray[index]
+                ] = [
+                    targetArray[index],
+                    targetArray[index - 1]
+                ];
+            }
+
+            if (
+                action === "down" &&
+                index <
+                    targetArray.length - 1
+            ) {
+                [
+                    targetArray[index + 1],
+                    targetArray[index]
+                ] = [
+                    targetArray[index],
+                    targetArray[index + 1]
+                ];
+            }
+
+            renderSelectedImagePreview(
+                targetArray,
+                container,
+                isAdmin
+            );
+        };
+}
+
+
+/* =========================================================
+   التحقق من نموذج إرسال العقار
+========================================================= */
+
+function validateOwnerPropertyForm() {
+    const ownerName =
+        getElement("#ownerName")
+            .value
+            .trim();
+
+    const ownerPhone =
+        getElement("#ownerPhone")
+            .value
+            .trim();
+
+    const propertyTitle =
+        getElement(
+            "#ownerPropertyTitle"
+        )
+            .value
+            .trim();
+
+    const propertyType =
+        getElement(
+            "#ownerPropertyType"
+        ).value;
+
+    const propertyArea =
+        getElement(
+            "#ownerPropertyArea"
+        ).value;
+
+    const propertyPrice =
+        Number(
+            getElement(
+                "#ownerPropertyPrice"
+            ).value
+        );
+
+    const description =
+        getElement(
+            "#ownerPropertyDescription"
+        )
+            .value
+            .trim();
+
+    const honeypot =
+        getElement(
+            "#websiteTrap"
+        ).value;
+
+    if (honeypot) {
+        throw new Error(
+            "تم رفض الطلب."
+        );
+    }
+
+    if (ownerName.length < 3) {
+        throw new Error(
+            "يرجى إدخال اسم صحيح."
+        );
+    }
+
+    if (
+        !/^[0-9+ ]{8,20}$/.test(
+            ownerPhone
+        )
+    ) {
+        throw new Error(
+            "رقم الهاتف غير صحيح."
+        );
+    }
+
+    if (propertyTitle.length < 3) {
+        throw new Error(
+            "عنوان العقار قصير."
+        );
+    }
+
+    if (!propertyType) {
+        throw new Error(
+            "اختر نوع الوحدة."
+        );
+    }
+
+    if (!propertyArea) {
+        throw new Error(
+            "اختر المنطقة."
+        );
+    }
+
+    if (
+        !propertyPrice ||
+        propertyPrice < 50 ||
+        propertyPrice > 500000
+    ) {
+        throw new Error(
+            "السعر غير صحيح."
+        );
+    }
+
+    if (description.length < 12) {
+        throw new Error(
+            "أضف وصفًا أوضح للعقار."
+        );
+    }
+
+    if (
+        selectedOwnerImages.length === 0
+    ) {
+        throw new Error(
+            "أضف صورة واحدة على الأقل."
+        );
+    }
+}
+
+
+/* =========================================================
+   إرسال طلب عقار للمراجعة
+========================================================= */
+
+async function submitOwnerPropertyForm(event) {
+    event.preventDefault();
+
+    const messageElement =
+        getElement(
+            "#ownerFormMessage"
+        );
+
+    const submitButton =
+        getElement(
+            "#submitOwnerPropertyButton"
+        );
+
+    try {
+        validateOwnerPropertyForm();
+
+        submitButton.disabled = true;
+        submitButton.textContent =
+            "جاري حفظ الطلب...";
+
+        const convertedImages = [];
+
+        for (
+            const file of selectedOwnerImages
+        ) {
+            convertedImages.push(
+                await convertImageFileToDataUrl(
+                    file
+                )
+            );
+        }
+
+        const propertyRequest = {
+            id: createId("request"),
+
+            ownerName:
+                getElement("#ownerName")
+                    .value
+                    .trim(),
+
+            ownerPhone:
+                getElement("#ownerPhone")
+                    .value
+                    .trim(),
+
+            ownerRole:
+                getElement("#ownerRole")
+                    .value,
+
+            title:
+                getElement(
+                    "#ownerPropertyTitle"
+                )
+                    .value
+                    .trim(),
+
+            type:
+                getElement(
+                    "#ownerPropertyType"
+                ).value,
+
+            category:
+                getElement(
+                    "#ownerCategory"
+                ).value,
+
+            area:
+                getElement(
+                    "#ownerPropertyArea"
+                ).value,
+
+            price:
+                Number(
+                    getElement(
+                        "#ownerPropertyPrice"
+                    ).value
+                ),
+
+            description:
+                getElement(
+                    "#ownerPropertyDescription"
+                )
+                    .value
+                    .trim(),
+
+            images: convertedImages,
+
+            status: "pending",
+
+            createdAt:
+                new Date().toISOString()
+        };
+
+        const requests =
+            getPropertyRequests();
+
+        requests.unshift(
+            propertyRequest
+        );
+
+        const saved =
+            savePropertyRequests(
+                requests
+            );
+
+        if (!saved) {
+            throw new Error(
+                "تعذر حفظ الطلب. قلّل عدد الصور أو حجمها."
+            );
+        }
+
+        event.target.reset();
+
+        selectedOwnerImages = [];
+
+        getElement(
+            "#ownerImagePreview"
+        ).innerHTML = "";
+
+        messageElement.textContent =
+            "✅ تم استلام طلبك بنجاح. ستتواصل معك خدمة العملاء بعد مراجعة البيانات.";
+
+        messageElement.classList.remove(
+            "hidden"
+        );
+
+        addSystemLog(
+            "تم استلام طلب عقار جديد: " +
+            propertyRequest.title,
+            "request"
+        );
+
+        renderAdminDashboard();
+    } catch (error) {
+        messageElement.textContent =
+            "❌ " + error.message;
+
+        messageElement.classList.remove(
+            "hidden"
+        );
+
+        addSystemLog(
+            error.message,
+            "validation"
+        );
+    } finally {
+        submitButton.disabled = false;
+        submitButton.textContent =
+            "إرسال العقار للمراجعة";
+    }
+}
+
+
+/* =========================================================
+   حماية كلمة مرور الإدارة
+========================================================= */
+
+function bytesToHex(buffer) {
+    return Array.from(
+        new Uint8Array(buffer)
+    )
+        .map(byte =>
+            byte
+                .toString(16)
+                .padStart(2, "0")
+        )
+        .join("");
+}
+
+function createRandomSalt() {
+    const randomBytes =
+        new Uint8Array(16);
+
+    crypto.getRandomValues(
+        randomBytes
+    );
+
+    return bytesToHex(
+        randomBytes
+    );
+}
+
+async function derivePasswordHash(
+    password,
+    salt
+) {
+    if (
+        !window.crypto ||
+        !crypto.subtle
+    ) {
+        throw new Error(
+            "المتصفح لا يدعم التحقق الآمن. جرّب فتح الموقع من Microsoft Edge أو Chrome عبر استضافة HTTPS."
+        );
+    }
+
+    const passwordKey =
+        await crypto.subtle.importKey(
+            "raw",
+            new TextEncoder().encode(
+                password
+            ),
+            "PBKDF2",
+            false,
+            ["deriveBits"]
+        );
+
+    const derivedBits =
+        await crypto.subtle.deriveBits(
+            {
+                name: "PBKDF2",
+                salt:
+                    new TextEncoder()
+                        .encode(salt),
+                iterations: 150000,
+                hash: "SHA-256"
+            },
+            passwordKey,
+            256
+        );
+
+    return bytesToHex(
+        derivedBits
+    );
+}
+
+async function createFirstAdminPassword() {
+    const password =
+        getElement(
+            "#setupPassword"
+        ).value;
+
+    const confirmation =
+        getElement(
+            "#confirmSetupPassword"
+        ).value;
+
+    const message =
+        getElement(
+            "#adminSetupMessage"
+        );
+
+    if (password.length < 10) {
+        message.textContent =
+            "استخدم 10 أحرف على الأقل.";
+
+        return;
+    }
+
+    if (password !== confirmation) {
+        message.textContent =
+            "كلمتا المرور غير متطابقتين.";
+
+        return;
+    }
+
+    try {
+        const salt =
+            createRandomSalt();
+
+        const hash =
+            await derivePasswordHash(
+                password,
+                salt
+            );
+
+        writeStorage(
+            STORAGE_KEYS.adminAuth,
+            {
+                salt,
+                hash
+            }
+        );
+
+        getElement(
+            "#adminSetupModal"
+        ).classList.add("hidden");
+
+        addSystemLog(
+            "تم إعداد كلمة مرور الإدارة لأول مرة.",
+            "security"
+        );
+
+        if (
+            location.hash === "#admin"
+        ) {
+            getElement(
+                "#adminLoginModal"
+            ).classList.remove("hidden");
+        }
+    } catch (error) {
+        message.textContent =
+            error.message;
+
+        addSystemLog(
+            error.message,
+            "security-error"
+        );
+    }
+}
+
+function isAdminLoginLocked() {
+    const lockUntil =
+        Number(
+            localStorage.getItem(
+                STORAGE_KEYS.loginLock
+            ) || 0
+        );
+
+    return Date.now() < lockUntil;
+}
+
+function getRemainingLockMinutes() {
+    const lockUntil =
+        Number(
+            localStorage.getItem(
+                STORAGE_KEYS.loginLock
+            ) || 0
+        );
+
+    return Math.max(
+        1,
+        Math.ceil(
+            (
+                lockUntil -
+                Date.now()
+            ) / 60000
+        )
+    );
+}
+
+async function loginToAdmin() {
+    const message =
+        getElement(
+            "#adminLoginMessage"
+        );
+
+    if (isAdminLoginLocked()) {
+        message.textContent =
+            "تم قفل الدخول مؤقتًا. حاول بعد " +
+            getRemainingLockMinutes() +
+            " دقيقة.";
+
+        return;
+    }
+
+    const authenticationData =
+        readStorage(
+            STORAGE_KEYS.adminAuth,
+            null
+        );
+
+    if (!authenticationData) {
+        getElement(
+            "#adminLoginModal"
+        ).classList.add("hidden");
+
+        getElement(
+            "#adminSetupModal"
+        ).classList.remove("hidden");
+
+        return;
+    }
+
+    const password =
+        getElement(
+            "#adminLoginPassword"
+        ).value;
+
+    try {
+        const enteredHash =
+            await derivePasswordHash(
+                password,
+                authenticationData.salt
+            );
+
+        if (
+            enteredHash ===
+            authenticationData.hash
+        ) {
+            localStorage.removeItem(
+                STORAGE_KEYS.loginAttempts
+            );
+
+            localStorage.removeItem(
+                STORAGE_KEYS.loginLock
+            );
+
+            sessionStorage.setItem(
+                "ak_admin_logged",
+                "yes"
+            );
+
+            getElement(
+                "#adminLoginPassword"
+            ).value = "";
+
+            getElement(
+                "#adminLoginModal"
+            ).classList.add("hidden");
+
+            openAdminPanel();
+
+            addSystemLog(
+                "تم تسجيل دخول الإدارة.",
+                "security"
+            );
+
+            return;
+        }
+
+        const attempts =
+            Number(
+                localStorage.getItem(
+                    STORAGE_KEYS
+                        .loginAttempts
+                ) || 0
+            ) + 1;
+
+        localStorage.setItem(
+            STORAGE_KEYS.loginAttempts,
+            String(attempts)
+        );
+
+        if (attempts >= 5) {
+            localStorage.setItem(
+                STORAGE_KEYS.loginLock,
+                String(
+                    Date.now() +
+                    15 * 60 * 1000
+                )
+            );
+
+            message.textContent =
+                "تم قفل الدخول لمدة 15 دقيقة.";
+        } else {
+            message.textContent =
+                "كلمة المرور غير صحيحة (" +
+                attempts +
+                "/5).";
+        }
+
+        addSystemLog(
+            "محاولة دخول فاشلة إلى الإدارة.",
+            "security"
+        );
+    } catch (error) {
+        message.textContent =
+            error.message;
+
+        addSystemLog(
+            error.message,
+            "security-error"
+        );
+    }
+}
+
+
+/* =========================================================
+   فتح وإغلاق لوحة الإدارة
+========================================================= */
+
+function openAdminPanel() {
+    const loggedIn =
+        sessionStorage.getItem(
+            "ak_admin_logged"
+        ) === "yes";
+
+    if (!loggedIn) {
+        getElement(
+            "#adminLoginModal"
+        ).classList.remove("hidden");
+
+        return;
+    }
+
+    document.body.classList.add(
+        "admin-open"
+    );
+
+    getElement(
+        "#adminShell"
+    ).classList.remove("hidden");
+
+    renderAdminDashboard();
+}
+
+function closeAdminPanel() {
+    document.body.classList.remove(
+        "admin-open"
+    );
+
+    getElement(
+        "#adminShell"
+    ).classList.add("hidden");
+
+    history.replaceState(
+        null,
+        "",
+        location.pathname +
+        location.search
+    );
+}
+
+function logoutFromAdmin() {
+    sessionStorage.removeItem(
+        "ak_admin_logged"
+    );
+
+    document.body.classList.remove(
+        "admin-open"
+    );
+
+    getElement(
+        "#adminShell"
+    ).classList.add("hidden");
+
+    history.replaceState(
+        null,
+        "",
+        location.pathname +
+        location.search
+    );
+
+    addSystemLog(
+        "تم تسجيل خروج الإدارة.",
+        "security"
+    );
+}
+
+
+/* =========================================================
+   التنقل داخل لوحة الإدارة
+========================================================= */
+
+function showAdminPage(pageName) {
+    getAllElements(
+        ".admin-page"
+    ).forEach(page => {
+        page.classList.remove(
+            "active"
+        );
+    });
+
+    const pageMap = {
+        dashboard:
+            "#adminPageDashboard",
+        properties:
+            "#adminPageProperties",
+        requests:
+            "#adminPageRequests",
+        settings:
+            "#adminPageSettings",
+        logs:
+            "#adminPageLogs"
+    };
+
+    const selectedPage =
+        getElement(
+            pageMap[pageName] ||
+            "#adminPageDashboard"
+        );
+
+    selectedPage.classList.add(
+        "active"
+    );
+}
+
+
+/* =========================================================
+   عرض لوحة الإدارة
+========================================================= */
+
+function renderAdminDashboard() {
+    const properties =
+        getProperties();
+
+    const requests =
+        getPropertyRequests();
+
+    const logs =
+        getSystemLogs();
+
+    const settings =
+        getSettings();
+
+    getElement(
+        "#publishedPropertiesCount"
+    ).textContent =
+        properties.length;
+
+    getElement(
+        "#pendingRequestsCount"
+    ).textContent =
+        requests.length;
+
+    getElement(
+        "#systemLogsCount"
+    ).textContent =
+        logs.length;
+
+    getElement(
+        "#domainStatus"
+    ).textContent =
+        settings.siteDomain
+            ? "تم الحفظ"
+            : "غير محدد";
+
+    getElement(
+        "#siteDomainInput"
+    ).value =
+        settings.siteDomain || "";
+
+    getElement(
+        "#currentDomainLabel"
+    ).textContent =
+        settings.siteDomain ||
+        "غير محدد";
+
+    renderAdminProperties();
+    renderAdminRequests();
+    renderSystemLogs();
+}
+
+
+/* =========================================================
+   قائمة العقارات داخل لوحة الإدارة
+========================================================= */
+
+function renderAdminProperties() {
+    const container =
+        getElement(
+            "#adminPropertiesList"
+        );
+
+    const properties =
+        getProperties();
+
+    if (properties.length === 0) {
+        container.innerHTML =
+            '<div class="card empty-message">' +
+            "لا توجد عقارات." +
+            "</div>";
+
+        return;
+    }
+
+    container.innerHTML =
+        properties
+            .map(property => {
+                const image =
+                    property.images[0];
+
+                return `
+                    <div
+                        class="card admin-property-row">
+
+                        ${
+                            image
+                                ? `
+                                    <img
+                                        src="${image}"
+                                        alt="${escapeHtml(
+                                            property.title
+                                        )}">
+                                  `
+                                : `
+                                    <div
+                                        style="
+                                            width: 80px;
+                                            height: 65px;
+                                            display: grid;
+                                            place-items: center;
+                                            border-radius: 10px;
+                                            background: #202b3d;
+                                        ">
+                                        🏠
+                                    </div>
+                                  `
+                        }
+
+                        <div>
+
+                            <strong>
+                                ${escapeHtml(
+                                    property.title
+                                )}
+                            </strong>
+
+                            <div class="muted">
+
+                                ${escapeHtml(
+                                    property.area
+                                )}
+
+                                ·
+
+                                ${property.price}
+
+                                درهم
+
+                            </div>
+
+                        </div>
+
+                        <div class="actions">
+
+                            <button
+                                class="button button-gold"
+                                type="button"
+                                onclick="editAdminProperty('${property.id}')">
+                                تعديل
+                            </button>
+
+                            <button
+                                class="button button-danger"
+                                type="button"
+                                onclick="deleteAdminProperty('${property.id}')">
+                                حذف
+                            </button>
+
+                        </div>
+
+                    </div>
+                `;
+            })
+            .join("");
+}
+
+
+/* =========================================================
+   تعديل عقار من لوحة الإدارة
+========================================================= */
+
+function editAdminProperty(propertyId) {
+    const property =
+        getProperties().find(
+            item =>
+                item.id === propertyId
+        );
+
+    if (!property) {
+        return;
+    }
+
+    getElement(
+        "#editingPropertyId"
+    ).value =
+        property.id;
+
+    getElement(
+        "#adminPropertyTitle"
+    ).value =
+        property.title;
+
+    getElement(
+        "#adminPropertyType"
+    ).value =
+        property.type;
+
+    getElement(
+        "#adminPropertyCategory"
+    ).value =
+        property.category;
+
+    getElement(
+        "#adminPropertyArea"
+    ).value =
+        property.area;
+
+    getElement(
+        "#adminPropertyPrice"
+    ).value =
+        property.price;
+
+    getElement(
+        "#adminPropertyStatus"
+    ).value =
+        property.status;
+
+    getElement(
+        "#adminPropertyDescription"
+    ).value =
+        property.description;
+
+    existingAdminImages =
+        [...property.images];
+
+    selectedAdminImages = [];
+
+    renderExistingAdminImages();
+
+    showAdminPage("properties");
+
+    getElement(
+        "#adminPropertyForm"
+    ).scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+}
+
+function renderExistingAdminImages() {
+    const container =
+        getElement(
+            "#adminImagePreview"
+        );
+
+    if (
+        selectedAdminImages.length > 0
+    ) {
+        renderSelectedImagePreview(
+            selectedAdminImages,
+            container,
+            true
+        );
+
+        return;
+    }
+
+    container.innerHTML =
+        existingAdminImages
+            .map((image, index) => `
+                <div class="preview-item">
+
+                    <img
+                        src="${image}"
+                        alt="صورة العقار">
+
+                    <div
+                        class="preview-actions">
+
+                        <button
+                            type="button"
+                            onclick="moveExistingAdminImage(${index}, -1)">
+                            ↑
+                        </button>
+
+                        <button
+                            type="button"
+                            onclick="moveExistingAdminImage(${index}, 1)">
+                            ↓
+                        </button>
+
+                        <button
+                            type="button"
+                            onclick="removeExistingAdminImage(${index})">
+                            ×
+                        </button>
+
+                    </div>
+
+                    ${
+                        index === 0
+                            ? `
+                                <div
+                                    style="
+                                        color: #e5bd4b;
+                                        font-size: 12px;
+                                        text-align: center;
+                                    ">
+                                    صورة الغلاف
+                                </div>
+                              `
+                            : ""
+                    }
+
+                </div>
+            `)
+            .join("");
+}
+
+function moveExistingAdminImage(
+    index,
+    direction
+) {
+    const newIndex =
+        index + direction;
+
+    if (
+        newIndex < 0 ||
+        newIndex >=
+            existingAdminImages.length
+    ) {
+        return;
+    }
+
+    [
+        existingAdminImages[index],
+        existingAdminImages[newIndex]
+    ] = [
+        existingAdminImages[newIndex],
+        existingAdminImages[index]
+    ];
+
+    renderExistingAdminImages();
+}
+
+function removeExistingAdminImage(index) {
+    existingAdminImages.splice(
+        index,
+        1
+    );
+
+    renderExistingAdminImages();
+}
+
+
+/* =========================================================
+   حذف عقار
+========================================================= */
+
+function deleteAdminProperty(propertyId) {
+    const confirmed =
+        confirm(
+            "هل تريد حذف هذا العقار نهائيًا؟"
+        );
+
+    if (!confirmed) {
+        return;
+    }
+
+    const updatedProperties =
+        getProperties().filter(
+            property =>
+                property.id !==
+                propertyId
+        );
+
+    saveProperties(
+        updatedProperties
+    );
+
+    addSystemLog(
+        "تم حذف عقار.",
+        "property"
+    );
+
+    renderProperties();
+    renderAdminDashboard();
+}
+
+
+/* =========================================================
+   إلغاء تعديل العقار
+========================================================= */
+
+function resetAdminPropertyForm() {
+    getElement(
+        "#adminPropertyForm"
+    ).reset();
+
+    getElement(
+        "#editingPropertyId"
+    ).value = "";
+
+    getElement(
+        "#adminPropertyImages"
+    ).value = "";
+
+    selectedAdminImages = [];
+    existingAdminImages = [];
+
+    getElement(
+        "#adminImagePreview"
+    ).innerHTML = "";
+
+    getElement(
+        "#adminPropertyMessage"
+    ).classList.add("hidden");
+}
+
+
+/* =========================================================
+   حفظ عقار من لوحة الإدارة
+========================================================= */
+
+async function saveAdminProperty(event) {
+    event.preventDefault();
+
+    const messageElement =
+        getElement(
+            "#adminPropertyMessage"
+        );
+
+    const propertyId =
+        getElement(
+            "#editingPropertyId"
+        ).value;
+
+    const title =
+        getElement(
+            "#adminPropertyTitle"
+        )
+            .value
+            .trim();
+
+    const type =
+        getElement(
+            "#adminPropertyType"
+        ).value;
+
+    const category =
+        getElement(
+            "#adminPropertyCategory"
+        ).value;
+
+    const area =
+        getElement(
+            "#adminPropertyArea"
+        ).value;
+
+    const price =
+        Number(
+            getElement(
+                "#adminPropertyPrice"
+            ).value
+        );
+
+    const status =
+        getElement(
+            "#adminPropertyStatus"
+        ).value;
+
+    const description =
+        getElement(
+            "#adminPropertyDescription"
+        )
+            .value
+            .trim();
+
+    try {
+        if (title.length < 3) {
+            throw new Error(
+                "عنوان العقار قصير."
+            );
+        }
+
+        if (!type) {
+            throw new Error(
+                "اختر نوع الوحدة."
+            );
+        }
+
+        if (!area) {
+            throw new Error(
+                "اختر المنطقة."
+            );
+        }
+
+        if (
+            !price ||
+            price < 50 ||
+            price > 500000
+        ) {
+            throw new Error(
+                "السعر غير صحيح."
+            );
+        }
+
+        let images =
+            [...existingAdminImages];
+
+        if (
+            selectedAdminImages.length > 0
+        ) {
+            images = [];
+
+            for (
+                const file of
+                selectedAdminImages
+            ) {
+                images.push(
+                    await convertImageFileToDataUrl(
+                        file
+                    )
+                );
+            }
+        }
+
+        const properties =
+            getProperties();
+
+        const existingPropertyIndex =
+            properties.findIndex(
+                property =>
+                    property.id ===
+                    propertyId
+            );
+
+        const propertyData =
+            normalizeProperty({
+                id:
+                    propertyId ||
+                    createId("property"),
+
+                title,
+                type,
+                category,
+                area,
+                price,
+                status,
+                description,
+                images,
+
+                createdAt:
+                    existingPropertyIndex >= 0
+                        ? properties[
+                            existingPropertyIndex
+                          ].createdAt
+                        : new Date()
+                            .toISOString()
+            });
+
+        if (
+            existingPropertyIndex >= 0
+        ) {
+            properties[
+                existingPropertyIndex
+            ] = propertyData;
+        } else {
+            properties.unshift(
+                propertyData
+            );
+        }
+
+        const saved =
+            saveProperties(properties);
+
+        if (!saved) {
+            throw new Error(
+                "تعذر حفظ العقار. قلّل عدد الصور أو حجمها."
+            );
+        }
+
+        messageElement.textContent =
+            existingPropertyIndex >= 0
+                ? "✅ تم تعديل العقار."
+                : "✅ تم إضافة العقار.";
+
+        messageElement.classList.remove(
+            "hidden"
+        );
+
+        addSystemLog(
+            existingPropertyIndex >= 0
+                ? "تم تعديل عقار: " +
+                  title
+                : "تم إضافة عقار: " +
+                  title,
+            "property"
+        );
+
+        resetAdminPropertyForm();
+
+        renderProperties();
+        renderAdminDashboard();
+    } catch (error) {
+        messageElement.textContent =
+            "❌ " + error.message;
+
+        messageElement.classList.remove(
+            "hidden"
+        );
+
+        addSystemLog(
+            error.message,
+            "property-error"
+        );
+    }
+}
+
+
+/* =========================================================
+   عرض طلبات العقارات
+========================================================= */
+
+function renderAdminRequests() {
+    const container =
+        getElement(
+            "#adminRequestsList"
+        );
+
+    const requests =
+        getPropertyRequests();
+
+    if (requests.length === 0) {
+        container.innerHTML =
+            '<div class="card empty-message">' +
+            "لا توجد طلبات معلقة." +
+            "</div>";
+
+        return;
+    }
+
+    container.innerHTML =
+        requests
+            .map(request => {
+                const image =
+                    request.images?.[0];
+
+                return `
+                    <div class="card">
+
+                        ${
+                            image
+                                ? `
+                                    <img
+                                        src="${image}"
+                                        alt="${escapeHtml(
+                                            request.title
+                                        )}"
+                                        style="
+                                            width: 100%;
+                                            max-height: 260px;
+                                            object-fit: cover;
+                                            border-radius: 14px;
+                                            margin-bottom: 12px;
+                                        ">
+                                  `
+                                : ""
+                        }
+
+                        <h3>
+                            ${escapeHtml(
+                                request.title
+                            )}
+                        </h3>
+
+                        <div class="muted">
+
+                            المرسل:
+
+                            ${escapeHtml(
+                                request.ownerName
+                            )}
+
+                            ·
+
+                            ${escapeHtml(
+                                request.ownerRole
+                            )}
+
+                        </div>
+
+                        <div class="muted">
+
+                            الهاتف:
+
+                            ${escapeHtml(
+                                request.ownerPhone
+                            )}
+
+                        </div>
+
+                        <p>
+
+                            📍
+
+                            ${escapeHtml(
+                                request.area
+                            )}
+
+                            ·
+
+                            ${request.price}
+
+                            درهم
+
+                        </p>
+
+                        <p class="muted">
+                            ${escapeHtml(
+                                request.description
+                            )}
+                        </p>
+
+                        <div class="actions">
+
+                            <button
+                                class="button button-green"
+                                type="button"
+                                onclick="approvePropertyRequest('${request.id}')">
+                                قبول ونشر
+                            </button>
+
+                            <button
+                                class="button button-danger"
+                                type="button"
+                                onclick="rejectPropertyRequest('${request.id}')">
+                                رفض
+                            </button>
+
+                            <a
+                                class="button button-dark"
+                                href="tel:${escapeHtml(
+                                    request.ownerPhone
+                                )}">
+                                اتصال
+                            </a>
+
+                        </div>
+
+                    </div>
+                `;
+            })
+            .join("");
+}
+
+function approvePropertyRequest(requestId) {
+    const requests =
+        getPropertyRequests();
+
+    const selectedRequest =
+        requests.find(
+            request =>
+                request.id === requestId
+        );
+
+    if (!selectedRequest) {
+        return;
+    }
+
+    const properties =
+        getProperties();
+
+    properties.unshift(
+        normalizeProperty({
+            ...selectedRequest,
+            id: createId("property"),
+            status: "available"
+        })
+    );
+
+    saveProperties(properties);
+
+    savePropertyRequests(
+        requests.filter(
+            request =>
+                request.id !== requestId
+        )
+    );
+
+    addSystemLog(
+        "تم قبول ونشر طلب عقار: " +
+        selectedRequest.title,
+        "publish"
+    );
+
+    renderProperties();
+    renderAdminDashboard();
+}
+
+function rejectPropertyRequest(requestId) {
+    const confirmed =
+        confirm(
+            "هل تريد رفض وحذف هذا الطلب؟"
+        );
+
+    if (!confirmed) {
+        return;
+    }
+
+    const requests =
+        getPropertyRequests();
+
+    savePropertyRequests(
+        requests.filter(
+            request =>
+                request.id !== requestId
+        )
+    );
+
+    addSystemLog(
+        "تم رفض طلب عقار.",
+        "request"
+    );
+
+    renderAdminDashboard();
+}
+
+
+/* =========================================================
+   إعداد النطاق وSEO
+========================================================= */
+
+function saveSiteDomain() {
+    let domain =
+        getElement(
+            "#siteDomainInput"
+        )
+            .value
+            .trim()
+            .replace(/\/$/, "");
+
+    if (
+        domain &&
+        !/^https?:\/\//i.test(domain)
+    ) {
+        alert(
+            "اكتب النطاق كاملًا ويبدأ بـ https://"
+        );
+
+        return;
+    }
+
+    const settings =
+        getSettings();
+
+    settings.siteDomain =
+        domain;
+
+    saveSettings(settings);
+
+    updateSeoLinks();
+
+    addSystemLog(
+        "تم تحديث نطاق الموقع.",
+        "settings"
+    );
+
+    renderAdminDashboard();
+}
+
+function getCurrentSiteUrl() {
+    const savedDomain =
+        getSettings().siteDomain;
+
+    if (savedDomain) {
+        return savedDomain;
+    }
+
+    if (
+        location.protocol === "http:" ||
+        location.protocol === "https:"
+    ) {
+        return location.origin;
+    }
+
+    return "";
+}
+
+function updateSeoLinks() {
+    const siteUrl =
+        getCurrentSiteUrl();
+
+    getElement(
+        "#canonicalUrl"
+    ).href =
+        siteUrl
+            ? siteUrl + "/"
+            : "";
+
+    getElement(
+        "#ogUrl"
+    ).content =
+        siteUrl
+            ? siteUrl + "/"
+            : "";
+}
+
+
+/* =========================================================
+   تغيير كلمة مرور الإدارة
+========================================================= */
+
+async function changeAdminPassword() {
+    const password =
+        getElement(
+            "#newAdminPassword"
+        ).value;
+
+    const confirmation =
+        getElement(
+            "#confirmNewAdminPassword"
+        ).value;
+
+    const message =
+        getElement(
+            "#changePasswordMessage"
+        );
+
+    if (password.length < 10) {
+        message.textContent =
+            "استخدم 10 أحرف على الأقل.";
+
+        return;
+    }
+
+    if (password !== confirmation) {
+        message.textContent =
+            "كلمتا المرور غير متطابقتين.";
+
+        return;
+    }
+
+    try {
+        const salt =
+            createRandomSalt();
+
+        const hash =
+            await derivePasswordHash(
+                password,
+                salt
+            );
+
+        writeStorage(
+            STORAGE_KEYS.adminAuth,
+            {
+                salt,
+                hash
+            }
+        );
+
+        getElement(
+            "#newAdminPassword"
+        ).value = "";
+
+        getElement(
+            "#confirmNewAdminPassword"
+        ).value = "";
+
+        message.textContent =
+            "✅ تم تغيير كلمة المرور.";
+
+        addSystemLog(
+            "تم تغيير كلمة مرور الإدارة.",
+            "security"
+        );
+    } catch (error) {
+        message.textContent =
+            "❌ " + error.message;
+
+        addSystemLog(
+            error.message,
+            "security-error"
+        );
+    }
+}
+
+
+/* =========================================================
+   النسخ الاحتياطي والاستيراد
+========================================================= */
+
+function exportWebsiteBackup() {
+    const backupData = {
+        version: 1,
+
+        properties:
+            getProperties(),
+
+        requests:
+            getPropertyRequests(),
+
+        settings:
+            getSettings(),
+
+        exportedAt:
+            new Date().toISOString()
+    };
+
+    const backupBlob =
+        new Blob(
+            [
+                JSON.stringify(
+                    backupData,
+                    null,
+                    2
+                )
+            ],
+            {
+                type:
+                    "application/json"
+            }
+        );
+
+    const downloadLink =
+        document.createElement("a");
+
+    downloadLink.href =
+        URL.createObjectURL(
+            backupBlob
+        );
+
+    downloadLink.download =
+        "al-khawaja-real-estate-backup.json";
+
+    downloadLink.click();
+
+    URL.revokeObjectURL(
+        downloadLink.href
+    );
+
+    getElement(
+        "#backupMessage"
+    ).textContent =
+        "✅ تم تنزيل النسخة الاحتياطية.";
+
+    addSystemLog(
+        "تم تنزيل نسخة احتياطية.",
+        "backup"
+    );
+}
+
+async function importWebsiteBackup(file) {
+    const message =
+        getElement(
+            "#backupMessage"
+        );
+
+    try {
+        const fileText =
+            await file.text();
+
+        const backupData =
+            JSON.parse(fileText);
+
+        if (
+            !Array.isArray(
+                backupData.properties
+            ) ||
+            !Array.isArray(
+                backupData.requests
+            )
+        ) {
+            throw new Error(
+                "ملف النسخة الاحتياطية غير صالح."
+            );
+        }
+
+        const normalizedProperties =
+            backupData.properties.map(
+                normalizeProperty
+            );
+
+        saveProperties(
+            normalizedProperties
+        );
+
+        savePropertyRequests(
+            backupData.requests
+        );
+
+        saveSettings(
+            backupData.settings ||
+            DEFAULT_SETTINGS
+        );
+
+        runWebsiteHealthCheck();
+
+        renderProperties();
+        renderAdminDashboard();
+
+        message.textContent =
+            "✅ تم استيراد النسخة الاحتياطية.";
+
+        addSystemLog(
+            "تم استيراد نسخة احتياطية.",
+            "backup"
+        );
+    } catch (error) {
+        message.textContent =
+            "❌ " + error.message;
+
+        addSystemLog(
+            error.message,
+            "backup-error"
+        );
+    }
+}
+
+
+/* =========================================================
+   سجل الأخطاء
+========================================================= */
+
+function renderSystemLogs() {
+    const container =
+        getElement(
+            "#systemLogsList"
+        );
+
+    const logs =
+        getSystemLogs();
+
+    if (logs.length === 0) {
+        container.innerHTML =
+            '<div class="card empty-message">' +
+            "لا توجد سجلات." +
+            "</div>";
+
+        return;
+    }
+
+    container.innerHTML =
+        logs
+            .map(log => `
+                <div class="log-item">
+
+                    <strong>
+                        ${escapeHtml(
+                            log.type
+                        )}
+                    </strong>
+
+                    ·
+
+                    ${escapeHtml(
+                        log.time
+                    )}
+
+                    <br>
+
+                    ${escapeHtml(
+                        log.message
+                    )}
+
+                </div>
+            `)
+            .join("");
+}
+
+function clearSystemLogs() {
+    const confirmed =
+        confirm(
+            "هل تريد حذف جميع السجلات؟"
+        );
+
+    if (!confirmed) {
+        return;
+    }
+
+    localStorage.removeItem(
+        STORAGE_KEYS.logs
+    );
+
+    renderAdminDashboard();
+}
+
+
+/* =========================================================
+   إعادة ضبط البيانات
+========================================================= */
+
+function resetWebsiteData() {
+    const firstConfirmation =
+        confirm(
+            "سيتم حذف العقارات والطلبات المحلية. هل تريد المتابعة؟"
+        );
+
+    if (!firstConfirmation) {
+        return;
+    }
+
+    const secondConfirmation =
+        confirm(
+            "تأكيد أخير: هل تريد إعادة البيانات إلى الوضع الافتراضي؟"
+        );
+
+    if (!secondConfirmation) {
+        return;
+    }
+
+    localStorage.removeItem(
+        STORAGE_KEYS.properties
+    );
+
+    localStorage.removeItem(
+        STORAGE_KEYS.requests
+    );
+
+    saveProperties(
+        DEFAULT_PROPERTIES
+            .map(normalizeProperty)
+    );
+
+    savePropertyRequests([]);
+
+    addSystemLog(
+        "تمت إعادة ضبط بيانات العقارات والطلبات.",
+        "reset"
+    );
+
+    renderProperties();
+    renderAdminDashboard();
+
+    alert(
+        "تمت إعادة ضبط بيانات العقارات والطلبات."
+    );
+}
+
+
+/* =========================================================
+   الترجمة
+========================================================= */
+
+function changeWebsiteLanguage(language) {
+    const translations =
+        TRANSLATIONS[language] ||
+        TRANSLATIONS.ar;
+
+    document.documentElement.lang =
+        language;
+
+    document.documentElement.dir =
+        language === "ar" ||
+        language === "ur"
+            ? "rtl"
+            : "ltr";
+
+    getAllElements(
+        "[data-i18n]"
+    ).forEach(element => {
+        const translationKey =
+            element.dataset.i18n;
+
+        if (
+            translations[
+                translationKey
+            ]
+        ) {
+            element.textContent =
+                translations[
+                    translationKey
+                ];
+        }
+    });
+
+    getAllElements(
+        "[data-language]"
+    ).forEach(button => {
+        button.classList.toggle(
+            "active",
+            button.dataset.language ===
+                language
+        );
+    });
+
+    const settings =
+        getSettings();
+
+    settings.language =
+        language;
+
+    saveSettings(settings);
+}
+
+
+/* =========================================================
+   ربط أحداث الصفحة
+========================================================= */
+
+/* صور نموذج الزائر */
+getElement(
+    "#ownerPropertyImages"
+).addEventListener(
+    "change",
+    function (event) {
+        selectedOwnerImages =
+            Array.from(
+                event.target.files
+            ).slice(0, 12);
+
+        renderSelectedImagePreview(
+            selectedOwnerImages,
+            getElement(
+                "#ownerImagePreview"
+            ),
+            false
+        );
+    }
+);
+
+/* صور نموذج الإدارة */
+getElement(
+    "#adminPropertyImages"
+).addEventListener(
+    "change",
+    function (event) {
+        selectedAdminImages =
+            Array.from(
+                event.target.files
+            ).slice(0, 12);
+
+        renderSelectedImagePreview(
+            selectedAdminImages,
+            getElement(
+                "#adminImagePreview"
+            ),
+            true
+        );
+    }
+);
+
+/* النماذج */
+getElement(
+    "#ownerPropertyForm"
+).addEventListener(
+    "submit",
+    submitOwnerPropertyForm
+);
+
+getElement(
+    "#adminPropertyForm"
+).addEventListener(
+    "submit",
+    saveAdminProperty
+);
+
+/* البحث والفلترة */
+getElement(
+    "#searchInput"
+).addEventListener(
+    "input",
+    renderProperties
+);
+
+getElement(
+    "#categoryFilter"
+).addEventListener(
+    "change",
+    renderProperties
+);
+
+getElement(
+    "#typeFilter"
+).addEventListener(
+    "change",
+    renderProperties
+);
+
+getElement(
+    "#maximumPriceFilter"
+).addEventListener(
+    "input",
+    renderProperties
+);
+
+getElement(
+    "#resetFiltersButton"
+).addEventListener(
+    "click",
+    function () {
+        getElement(
+            "#searchInput"
+        ).value = "";
+
+        getElement(
+            "#categoryFilter"
+        ).value = "";
+
+        getElement(
+            "#typeFilter"
+        ).value = "";
+
+        getElement(
+            "#maximumPriceFilter"
+        ).value = "";
+
+        renderProperties();
+    }
+);
+
+/* اللغات */
+getAllElements(
+    "[data-language]"
+).forEach(button => {
+    button.addEventListener(
+        "click",
+        function () {
+            changeWebsiteLanguage(
+                button.dataset.language
+            );
+        }
+    );
+});
+
+/* إعداد الإدارة */
+getElement(
+    "#createAdminPasswordButton"
+).addEventListener(
+    "click",
+    createFirstAdminPassword
+);
+
+getElement(
+    "#adminLoginButton"
+).addEventListener(
+    "click",
+    loginToAdmin
+);
+
+getElement(
+    "#adminLoginPassword"
+).addEventListener(
+    "keydown",
+    function (event) {
+        if (event.key === "Enter") {
+            loginToAdmin();
+        }
+    }
+);
+
+getElement(
+    "#closeAdminLoginButton"
+).addEventListener(
+    "click",
+    function () {
+        getElement(
+            "#adminLoginModal"
+        ).classList.add("hidden");
+
+        history.replaceState(
+            null,
+            "",
+            location.pathname +
+            location.search
+        );
+    }
+);
+
+getElement(
+    "#adminLogoutButton"
+).addEventListener(
+    "click",
+    logoutFromAdmin
+);
+
+getElement(
+    "#viewWebsiteButton"
+).addEventListener(
+    "click",
+    closeAdminPanel
+);
+
+/* تنقل لوحة الإدارة */
+getAllElements(
+    "[data-admin-page]"
+).forEach(button => {
+    button.addEventListener(
+        "click",
+        function () {
+            showAdminPage(
+                button.dataset.adminPage
+            );
+        }
+    );
+});
+
+/* إلغاء التعديل */
+getElement(
+    "#cancelPropertyEditButton"
+).addEventListener(
+    "click",
+    resetAdminPropertyForm
+);
+
+/* الإعدادات */
+getElement(
+    "#saveSiteDomainButton"
+).addEventListener(
+    "click",
+    saveSiteDomain
+);
+
+getElement(
+    "#changeAdminPasswordButton"
+).addEventListener(
+    "click",
+    changeAdminPassword
+);
+
+getElement(
+    "#exportBackupButton"
+).addEventListener(
+    "click",
+    exportWebsiteBackup
+);
+
+getElement(
+    "#importBackupInput"
+).addEventListener(
+    "change",
+    function (event) {
+        const selectedFile =
+            event.target.files[0];
+
+        if (selectedFile) {
+            importWebsiteBackup(
+                selectedFile
+            );
+        }
+
+        event.target.value = "";
+    }
+);
+
+getElement(
+    "#resetWebsiteDataButton"
+).addEventListener(
+    "click",
+    resetWebsiteData
+);
+
+/* السجلات */
+getElement(
+    "#runHealthCheckButton"
+).addEventListener(
+    "click",
+    function () {
+        const success =
+            runWebsiteHealthCheck();
+
+        renderProperties();
+        renderAdminDashboard();
+
+        alert(
+            success
+                ? "تم فحص الموقع وإصلاح البيانات القابلة للإصلاح."
+                : "حدث خطأ أثناء فحص الموقع. راجع سجل الأخطاء."
+        );
+    }
+);
+
+getElement(
+    "#clearLogsButton"
+).addEventListener(
+    "click",
+    clearSystemLogs
+);
+
+
+/* =========================================================
+   إتاحة دوال أزرار HTML
+========================================================= */
+
+window.editAdminProperty =
+    editAdminProperty;
+
+window.deleteAdminProperty =
+    deleteAdminProperty;
+
+window.moveExistingAdminImage =
+    moveExistingAdminImage;
+
+window.removeExistingAdminImage =
+    removeExistingAdminImage;
+
+window.approvePropertyRequest =
+    approvePropertyRequest;
+
+window.rejectPropertyRequest =
+    rejectPropertyRequest;
+
+
+/* =========================================================
+   تشغيل الموقع
+========================================================= */
+
+function initializeWebsite() {
+    runWebsiteHealthCheck();
+
+    updateGeneralWhatsAppLinks();
+
+    renderProperties();
+
+    const settings =
+        getSettings();
+
+    changeWebsiteLanguage(
+        settings.language || "ar"
+    );
+
+    getElement(
+        "#currentYear"
+    ).textContent =
+        new Date().getFullYear();
+
+    /*
+      إعداد كلمة المرور يظهر تلقائيًا
+      في أول مرة فقط.
+    */
+    if (
+        !localStorage.getItem(
+            STORAGE_KEYS.adminAuth
+        )
+    ) {
+        getElement(
+            "#adminSetupModal"
+        ).classList.remove("hidden");
+    }
+
+    /*
+      فتح الإدارة عن طريق:
+      index.html#admin
+    */
+    if (
+        location.hash === "#admin"
+    ) {
+        openAdminPanel();
+    }
+
+    window.addEventListener(
+        "hashchange",
+        function () {
+            if (
+                location.hash ===
+                "#admin"
+            ) {
+                openAdminPanel();
+            }
+        }
+    );
+}
+
+initializeWebsite();
+
+</script>
+
+</body>
+</html>
